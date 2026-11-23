@@ -1,0 +1,2557 @@
+text_id,domisili_seg,y_true,seed,prob,pred
+1-1017,Jabodetabek,0,42,0.0,0
+1-1026,Jabodetabek,1,42,0.0,0
+1-1028,Jabodetabek,1,42,1.0,1
+1-1031,Jabodetabek,1,42,1.0,1
+1-1064,Jabodetabek,1,42,1.0,1
+1-107,Luar Jabodetabek,0,42,0.0,0
+1-107,Jabodetabek,0,42,0.0,0
+1-1104,Jabodetabek,1,42,1.0,1
+1-1105,Jabodetabek,0,42,0.0,0
+1-1109,Jabodetabek,1,42,1.0,1
+1-1111,Jabodetabek,1,42,1.0,1
+1-1116,Jabodetabek,1,42,1.0,1
+1-1158,Jabodetabek,0,42,0.0,0
+1-118,Luar Jabodetabek,0,42,0.0,0
+1-118,Jabodetabek,0,42,0.0,0
+1-12,Luar Jabodetabek,0,42,1.0,1
+1-12,Jabodetabek,0,42,1.0,1
+1-1225,Jabodetabek,0,42,0.0,0
+1-1256,Jabodetabek,0,42,0.0,0
+1-1257,Jabodetabek,0,42,0.0,0
+1-127,Luar Jabodetabek,0,42,1.0,1
+1-127,Jabodetabek,0,42,1.0,1
+1-1280,Jabodetabek,0,42,0.0,0
+1-1283,Jabodetabek,0,42,0.0,0
+1-1285,Jabodetabek,0,42,0.0,0
+1-132,Luar Jabodetabek,1,42,1.0,1
+1-132,Jabodetabek,1,42,1.0,1
+1-1332,Jabodetabek,0,42,0.0,0
+1-1350,Jabodetabek,0,42,1.0,1
+1-1364,Jabodetabek,0,42,0.0,0
+1-1371,Jabodetabek,0,42,0.0,0
+1-1379,Jabodetabek,0,42,0.0,0
+1-139,Luar Jabodetabek,0,42,0.0,0
+1-139,Jabodetabek,0,42,0.0,0
+1-1416,Jabodetabek,0,42,1.0,1
+1-1417,Jabodetabek,0,42,0.0,0
+1-1450,Jabodetabek,0,42,0.0,0
+1-1460,Jabodetabek,0,42,0.0,0
+1-1463,Jabodetabek,1,42,0.0,0
+1-1469,Jabodetabek,0,42,0.0,0
+1-1476,Jabodetabek,1,42,1.0,1
+1-1514,Jabodetabek,1,42,0.0,0
+1-1516,Jabodetabek,0,42,0.0,0
+1-1523,Jabodetabek,0,42,0.0,0
+1-1531,Jabodetabek,0,42,0.0,0
+1-1548,Jabodetabek,0,42,0.0,0
+1-1559,Jabodetabek,0,42,0.0,0
+1-1579,Jabodetabek,0,42,0.0,0
+1-1585,Jabodetabek,0,42,0.0,0
+1-1589,Jabodetabek,0,42,0.0,0
+1-1646,Jabodetabek,0,42,0.0,0
+1-1650,Jabodetabek,0,42,0.0,0
+1-1653,Jabodetabek,0,42,1.0,1
+1-1655,Jabodetabek,1,42,1.0,1
+1-1686,Jabodetabek,1,42,1.0,1
+1-1703,Jabodetabek,1,42,1.0,1
+1-173,Luar Jabodetabek,0,42,0.0,0
+1-173,Jabodetabek,0,42,0.0,0
+1-1731,Jabodetabek,0,42,0.0,0
+1-1736,Jabodetabek,1,42,1.0,1
+1-1740,Jabodetabek,0,42,0.0,0
+1-1742,Jabodetabek,0,42,0.0,0
+1-1763,Jabodetabek,0,42,0.0,0
+1-1785,Jabodetabek,0,42,0.0,0
+1-1852,Jabodetabek,0,42,0.0,0
+1-1859,Jabodetabek,0,42,0.0,0
+1-1872,Jabodetabek,0,42,0.0,0
+1-1914,Jabodetabek,0,42,0.0,0
+1-1952,Jabodetabek,0,42,1.0,1
+1-1965,Jabodetabek,0,42,1.0,1
+1-1974,Jabodetabek,1,42,1.0,1
+1-1981,Jabodetabek,0,42,0.0,0
+1-1984,Jabodetabek,0,42,0.0,0
+1-1988,Jabodetabek,1,42,1.0,1
+1-2020,Luar Jabodetabek,0,42,0.0,0
+1-2020,Jabodetabek,0,42,0.0,0
+1-2035,Luar Jabodetabek,0,42,0.0,0
+1-2035,Jabodetabek,0,42,0.0,0
+1-2039,Luar Jabodetabek,1,42,0.0,0
+1-2039,Jabodetabek,0,42,0.0,0
+1-2074,Luar Jabodetabek,0,42,1.0,1
+1-2074,Jabodetabek,0,42,1.0,1
+1-208,Luar Jabodetabek,0,42,1.0,1
+1-208,Jabodetabek,0,42,1.0,1
+1-2118,Luar Jabodetabek,1,42,0.0,0
+1-2118,Jabodetabek,0,42,0.0,0
+1-2131,Luar Jabodetabek,1,42,0.0,0
+1-2131,Jabodetabek,0,42,0.0,0
+1-2146,Luar Jabodetabek,1,42,0.0,0
+1-2146,Jabodetabek,0,42,0.0,0
+1-2179,Luar Jabodetabek,0,42,0.0,0
+1-2179,Jabodetabek,0,42,0.0,0
+1-218,Luar Jabodetabek,0,42,0.0,0
+1-218,Jabodetabek,0,42,0.0,0
+1-2221,Luar Jabodetabek,0,42,0.0,0
+1-2221,Jabodetabek,0,42,0.0,0
+1-2251,Luar Jabodetabek,1,42,0.0,0
+1-2251,Jabodetabek,0,42,0.0,0
+1-2259,Luar Jabodetabek,1,42,0.0,0
+1-2259,Jabodetabek,0,42,0.0,0
+1-2314,Jabodetabek,0,42,0.0,0
+1-2348,Luar Jabodetabek,0,42,1.0,1
+1-2348,Jabodetabek,0,42,1.0,1
+1-2387,Luar Jabodetabek,1,42,1.0,1
+1-2387,Jabodetabek,0,42,1.0,1
+1-2434,Luar Jabodetabek,0,42,0.0,0
+1-2434,Jabodetabek,0,42,0.0,0
+1-2435,Luar Jabodetabek,0,42,0.0,0
+1-2435,Jabodetabek,0,42,0.0,0
+1-2444,Luar Jabodetabek,0,42,0.0,0
+1-2444,Jabodetabek,0,42,0.0,0
+1-2456,Luar Jabodetabek,0,42,0.0,0
+1-2456,Jabodetabek,0,42,0.0,0
+1-2470,Luar Jabodetabek,1,42,0.0,0
+1-2470,Jabodetabek,0,42,0.0,0
+1-2487,Luar Jabodetabek,1,42,0.0,0
+1-2487,Jabodetabek,0,42,0.0,0
+1-249,Luar Jabodetabek,0,42,0.0,0
+1-249,Jabodetabek,0,42,0.0,0
+1-2498,Luar Jabodetabek,1,42,0.0,0
+1-2498,Jabodetabek,0,42,0.0,0
+1-25,Luar Jabodetabek,0,42,1.0,1
+1-25,Jabodetabek,0,42,1.0,1
+1-251,Jabodetabek,0,42,0.0,0
+1-2530,Luar Jabodetabek,0,42,0.0,0
+1-2530,Jabodetabek,0,42,0.0,0
+1-254,Luar Jabodetabek,0,42,0.0,0
+1-254,Jabodetabek,0,42,0.0,0
+1-2549,Luar Jabodetabek,0,42,0.0,0
+1-2549,Jabodetabek,0,42,0.0,0
+1-2610,Luar Jabodetabek,1,42,1.0,1
+1-2610,Jabodetabek,1,42,1.0,1
+1-263,Luar Jabodetabek,0,42,0.0,0
+1-263,Jabodetabek,0,42,0.0,0
+1-266,Luar Jabodetabek,0,42,0.0,0
+1-266,Jabodetabek,0,42,0.0,0
+1-2664,Luar Jabodetabek,0,42,0.0,0
+1-2664,Jabodetabek,0,42,0.0,0
+1-2697,Luar Jabodetabek,1,42,0.0,0
+1-2697,Jabodetabek,0,42,0.0,0
+1-2703,Luar Jabodetabek,0,42,0.0,0
+1-2703,Jabodetabek,0,42,0.0,0
+1-2717,Luar Jabodetabek,0,42,0.0,0
+1-2717,Jabodetabek,0,42,0.0,0
+1-2719,Luar Jabodetabek,0,42,0.0,0
+1-2719,Jabodetabek,0,42,0.0,0
+1-2722,Luar Jabodetabek,0,42,1.0,1
+1-2722,Jabodetabek,0,42,1.0,1
+1-2748,Luar Jabodetabek,0,42,0.0,0
+1-2748,Jabodetabek,0,42,0.0,0
+1-276,Luar Jabodetabek,0,42,0.0,0
+1-276,Jabodetabek,0,42,0.0,0
+1-2760,Luar Jabodetabek,0,42,1.0,1
+1-2760,Jabodetabek,1,42,1.0,1
+1-2775,Luar Jabodetabek,0,42,0.0,0
+1-2775,Jabodetabek,0,42,0.0,0
+1-280,Luar Jabodetabek,0,42,0.0,0
+1-280,Jabodetabek,0,42,0.0,0
+1-2825,Luar Jabodetabek,0,42,1.0,1
+1-2825,Jabodetabek,1,42,1.0,1
+1-2865,Luar Jabodetabek,0,42,0.0,0
+1-2865,Jabodetabek,0,42,0.0,0
+1-2873,Luar Jabodetabek,0,42,1.0,1
+1-2873,Jabodetabek,0,42,1.0,1
+1-2879,Luar Jabodetabek,0,42,1.0,1
+1-2879,Jabodetabek,0,42,1.0,1
+1-2908,Luar Jabodetabek,0,42,1.0,1
+1-2908,Jabodetabek,0,42,1.0,1
+1-2913,Luar Jabodetabek,0,42,0.0,0
+1-2913,Jabodetabek,0,42,0.0,0
+1-2951,Luar Jabodetabek,0,42,0.0,0
+1-2951,Jabodetabek,0,42,0.0,0
+1-2984,Luar Jabodetabek,1,42,1.0,1
+1-2984,Jabodetabek,0,42,1.0,1
+1-2997,Luar Jabodetabek,0,42,0.0,0
+1-2997,Jabodetabek,0,42,0.0,0
+1-30,Luar Jabodetabek,0,42,0.0,0
+1-30,Jabodetabek,0,42,0.0,0
+1-3004,Luar Jabodetabek,0,42,0.0,0
+1-3004,Jabodetabek,0,42,0.0,0
+1-3015,Luar Jabodetabek,0,42,0.0,0
+1-3019,Luar Jabodetabek,0,42,0.0,0
+1-3047,Luar Jabodetabek,0,42,0.0,0
+1-3054,Luar Jabodetabek,0,42,0.0,0
+1-3054,Jabodetabek,0,42,0.0,0
+1-3093,Luar Jabodetabek,0,42,1.0,1
+1-3098,Luar Jabodetabek,0,42,0.0,0
+1-310,Luar Jabodetabek,0,42,0.0,0
+1-310,Jabodetabek,0,42,1.0,1
+1-311,Luar Jabodetabek,0,42,0.0,0
+1-311,Jabodetabek,0,42,0.0,0
+1-3123,Luar Jabodetabek,0,42,1.0,1
+1-3133,Luar Jabodetabek,0,42,0.0,0
+1-3148,Luar Jabodetabek,0,42,0.0,0
+1-315,Luar Jabodetabek,0,42,0.0,0
+1-315,Jabodetabek,0,42,0.0,0
+1-317,Luar Jabodetabek,0,42,0.0,0
+1-317,Jabodetabek,0,42,0.0,0
+1-3179,Luar Jabodetabek,0,42,0.0,0
+1-3208,Luar Jabodetabek,0,42,0.0,0
+1-3208,Jabodetabek,0,42,0.0,0
+1-322,Luar Jabodetabek,0,42,0.0,0
+1-322,Jabodetabek,0,42,0.0,0
+1-3238,Luar Jabodetabek,0,42,0.0,0
+1-3238,Jabodetabek,0,42,1.0,1
+1-3248,Luar Jabodetabek,0,42,1.0,1
+1-3254,Luar Jabodetabek,0,42,0.0,0
+1-327,Luar Jabodetabek,0,42,0.0,0
+1-327,Jabodetabek,0,42,0.0,0
+1-3287,Luar Jabodetabek,0,42,0.0,0
+1-3332,Luar Jabodetabek,0,42,0.0,0
+1-3354,Luar Jabodetabek,0,42,1.0,1
+1-3354,Jabodetabek,1,42,1.0,1
+1-3357,Luar Jabodetabek,0,42,0.0,0
+1-336,Luar Jabodetabek,0,42,0.0,0
+1-336,Jabodetabek,0,42,1.0,1
+1-3376,Luar Jabodetabek,0,42,0.0,0
+1-3391,Luar Jabodetabek,0,42,0.0,0
+1-3400,Luar Jabodetabek,0,42,1.0,1
+1-3400,Jabodetabek,0,42,1.0,1
+1-3408,Luar Jabodetabek,0,42,0.0,0
+1-3408,Jabodetabek,0,42,0.0,0
+1-3456,Luar Jabodetabek,0,42,1.0,1
+1-3477,Luar Jabodetabek,0,42,0.0,0
+1-3477,Jabodetabek,0,42,0.0,0
+1-3489,Luar Jabodetabek,0,42,0.0,0
+1-3495,Luar Jabodetabek,0,42,0.0,0
+1-3502,Luar Jabodetabek,0,42,0.0,0
+1-3504,Luar Jabodetabek,0,42,1.0,1
+1-3504,Jabodetabek,1,42,1.0,1
+1-3509,Luar Jabodetabek,0,42,0.0,0
+1-3510,Luar Jabodetabek,0,42,0.0,0
+1-3510,Jabodetabek,0,42,0.0,0
+1-352,Luar Jabodetabek,0,42,0.0,0
+1-352,Jabodetabek,0,42,0.0,0
+1-354,Luar Jabodetabek,0,42,0.0,0
+1-354,Jabodetabek,0,42,0.0,0
+1-3540,Luar Jabodetabek,0,42,0.0,0
+1-3540,Jabodetabek,0,42,0.0,0
+1-3543,Luar Jabodetabek,0,42,0.0,0
+1-3554,Luar Jabodetabek,0,42,0.0,0
+1-3563,Luar Jabodetabek,0,42,1.0,1
+1-357,Luar Jabodetabek,0,42,0.0,0
+1-357,Jabodetabek,0,42,0.0,0
+1-3574,Luar Jabodetabek,0,42,1.0,1
+1-3574,Jabodetabek,0,42,1.0,1
+1-3586,Luar Jabodetabek,0,42,0.0,0
+1-360,Luar Jabodetabek,0,42,0.0,0
+1-360,Jabodetabek,0,42,0.0,0
+1-3610,Luar Jabodetabek,0,42,0.0,0
+1-3623,Luar Jabodetabek,0,42,0.0,0
+1-3625,Luar Jabodetabek,0,42,0.0,0
+1-3625,Jabodetabek,0,42,0.0,0
+1-3626,Luar Jabodetabek,0,42,0.0,0
+1-3626,Jabodetabek,0,42,0.0,0
+1-3684,Luar Jabodetabek,0,42,0.0,0
+1-3692,Luar Jabodetabek,0,42,0.0,0
+1-3692,Jabodetabek,0,42,0.0,0
+1-3695,Luar Jabodetabek,0,42,1.0,1
+1-3712,Luar Jabodetabek,0,42,0.0,0
+1-3740,Luar Jabodetabek,0,42,0.0,0
+1-3786,Luar Jabodetabek,0,42,1.0,1
+1-3790,Luar Jabodetabek,0,42,1.0,1
+1-3790,Jabodetabek,1,42,1.0,1
+1-3801,Luar Jabodetabek,0,42,1.0,1
+1-3806,Luar Jabodetabek,0,42,0.0,0
+1-3806,Jabodetabek,0,42,0.0,0
+1-3820,Luar Jabodetabek,0,42,0.0,0
+1-3820,Jabodetabek,0,42,0.0,0
+1-3832,Luar Jabodetabek,0,42,0.0,0
+1-3836,Luar Jabodetabek,0,42,1.0,1
+1-3866,Luar Jabodetabek,0,42,0.0,0
+1-3934,Luar Jabodetabek,0,42,0.0,0
+1-3938,Luar Jabodetabek,0,42,0.0,0
+1-3938,Jabodetabek,0,42,0.0,0
+1-3940,Luar Jabodetabek,0,42,0.0,0
+1-3940,Jabodetabek,0,42,0.0,0
+1-398,Luar Jabodetabek,0,42,1.0,1
+1-398,Jabodetabek,0,42,1.0,1
+1-3982,Luar Jabodetabek,0,42,0.0,0
+1-4017,Luar Jabodetabek,0,42,0.0,0
+1-4017,Jabodetabek,0,42,0.0,0
+1-4018,Luar Jabodetabek,0,42,0.0,0
+1-4018,Jabodetabek,0,42,0.0,0
+1-408,Luar Jabodetabek,0,42,0.0,0
+1-408,Jabodetabek,0,42,0.0,0
+1-4119,Jabodetabek,0,42,0.0,0
+1-4142,Luar Jabodetabek,0,42,0.0,0
+1-4142,Jabodetabek,0,42,0.0,0
+1-4145,Luar Jabodetabek,0,42,0.0,0
+1-4145,Jabodetabek,0,42,0.0,0
+1-4158,Luar Jabodetabek,0,42,0.0,0
+1-4158,Jabodetabek,0,42,0.0,0
+1-4193,Luar Jabodetabek,0,42,0.0,0
+1-4193,Jabodetabek,0,42,0.0,0
+1-4223,Luar Jabodetabek,0,42,0.0,0
+1-4223,Jabodetabek,0,42,0.0,0
+1-4225,Luar Jabodetabek,1,42,0.0,0
+1-4225,Jabodetabek,1,42,0.0,0
+1-4253,Luar Jabodetabek,0,42,0.0,0
+1-4253,Jabodetabek,0,42,0.0,0
+1-4268,Luar Jabodetabek,0,42,0.0,0
+1-4268,Jabodetabek,0,42,0.0,0
+1-4276,Jabodetabek,0,42,0.0,0
+1-4299,Luar Jabodetabek,0,42,0.0,0
+1-4299,Jabodetabek,0,42,0.0,0
+1-430,Luar Jabodetabek,0,42,0.0,0
+1-430,Jabodetabek,0,42,0.0,0
+1-4334,Luar Jabodetabek,0,42,0.0,0
+1-4334,Jabodetabek,0,42,0.0,0
+1-4352,Luar Jabodetabek,0,42,1.0,1
+1-4352,Jabodetabek,1,42,1.0,1
+1-4388,Luar Jabodetabek,0,42,0.0,0
+1-4388,Jabodetabek,0,42,0.0,0
+1-4392,Luar Jabodetabek,0,42,0.0,0
+1-4392,Jabodetabek,0,42,0.0,0
+1-4404,Luar Jabodetabek,0,42,0.0,0
+1-4404,Jabodetabek,0,42,0.0,0
+1-4408,Luar Jabodetabek,0,42,0.0,0
+1-4408,Jabodetabek,0,42,0.0,0
+1-443,Luar Jabodetabek,1,42,1.0,1
+1-443,Jabodetabek,1,42,1.0,1
+1-4462,Luar Jabodetabek,0,42,0.0,0
+1-4462,Jabodetabek,0,42,0.0,0
+1-447,Jabodetabek,0,42,0.0,0
+1-448,Luar Jabodetabek,0,42,0.0,0
+1-448,Jabodetabek,0,42,0.0,0
+1-4487,Luar Jabodetabek,0,42,0.0,0
+1-4487,Jabodetabek,0,42,0.0,0
+1-4497,Luar Jabodetabek,0,42,0.0,0
+1-4497,Jabodetabek,0,42,0.0,0
+1-4499,Luar Jabodetabek,0,42,0.0,0
+1-4499,Jabodetabek,0,42,0.0,0
+1-450,Luar Jabodetabek,1,42,1.0,1
+1-450,Jabodetabek,0,42,1.0,1
+1-4520,Luar Jabodetabek,0,42,0.0,0
+1-4520,Jabodetabek,1,42,0.0,0
+1-4566,Luar Jabodetabek,0,42,0.0,0
+1-4566,Jabodetabek,0,42,0.0,0
+1-4568,Luar Jabodetabek,0,42,0.0,0
+1-4568,Jabodetabek,0,42,0.0,0
+1-4578,Luar Jabodetabek,0,42,0.0,0
+1-4578,Jabodetabek,0,42,0.0,0
+1-4601,Luar Jabodetabek,0,42,0.0,0
+1-4601,Jabodetabek,0,42,0.0,0
+1-4625,Luar Jabodetabek,0,42,0.0,0
+1-4625,Jabodetabek,0,42,0.0,0
+1-4657,Luar Jabodetabek,0,42,1.0,1
+1-4657,Jabodetabek,0,42,1.0,1
+1-4665,Jabodetabek,0,42,0.0,0
+1-4666,Luar Jabodetabek,0,42,0.0,0
+1-4666,Jabodetabek,0,42,0.0,0
+1-4675,Luar Jabodetabek,0,42,0.0,0
+1-4675,Jabodetabek,0,42,0.0,0
+1-4679,Luar Jabodetabek,0,42,1.0,1
+1-4679,Jabodetabek,0,42,1.0,1
+1-469,Luar Jabodetabek,0,42,1.0,1
+1-469,Jabodetabek,0,42,1.0,1
+1-47,Luar Jabodetabek,1,42,1.0,1
+1-47,Jabodetabek,0,42,1.0,1
+1-4727,Luar Jabodetabek,0,42,1.0,1
+1-4727,Jabodetabek,0,42,1.0,1
+1-4728,Luar Jabodetabek,1,42,0.0,0
+1-4728,Jabodetabek,0,42,0.0,0
+1-4732,Luar Jabodetabek,0,42,0.0,0
+1-4732,Jabodetabek,0,42,0.0,0
+1-4733,Luar Jabodetabek,1,42,1.0,1
+1-4733,Jabodetabek,1,42,1.0,1
+1-4752,Luar Jabodetabek,0,42,0.0,0
+1-4752,Jabodetabek,0,42,0.0,0
+1-4771,Luar Jabodetabek,0,42,0.0,0
+1-4771,Jabodetabek,0,42,0.0,0
+1-4795,Luar Jabodetabek,0,42,0.0,0
+1-4795,Jabodetabek,0,42,0.0,0
+1-4805,Luar Jabodetabek,0,42,0.0,0
+1-4805,Jabodetabek,0,42,0.0,0
+1-4815,Luar Jabodetabek,0,42,0.0,0
+1-4815,Jabodetabek,0,42,0.0,0
+1-4834,Luar Jabodetabek,0,42,0.0,0
+1-4834,Jabodetabek,0,42,0.0,0
+1-4838,Luar Jabodetabek,0,42,0.0,0
+1-4838,Jabodetabek,0,42,0.0,0
+1-4863,Luar Jabodetabek,0,42,0.0,0
+1-4863,Jabodetabek,0,42,0.0,0
+1-4874,Luar Jabodetabek,0,42,0.0,0
+1-4874,Jabodetabek,0,42,0.0,0
+1-4886,Luar Jabodetabek,0,42,0.0,0
+1-4886,Jabodetabek,0,42,0.0,0
+1-4888,Luar Jabodetabek,0,42,0.0,0
+1-4888,Jabodetabek,0,42,0.0,0
+1-4899,Luar Jabodetabek,0,42,0.0,0
+1-4899,Jabodetabek,0,42,0.0,0
+1-4904,Luar Jabodetabek,0,42,0.0,0
+1-4904,Jabodetabek,0,42,0.0,0
+1-4908,Luar Jabodetabek,0,42,0.0,0
+1-4908,Jabodetabek,0,42,0.0,0
+1-4928,Luar Jabodetabek,0,42,0.0,0
+1-4928,Jabodetabek,0,42,0.0,0
+1-4957,Luar Jabodetabek,0,42,0.0,0
+1-4957,Jabodetabek,0,42,0.0,0
+1-4991,Luar Jabodetabek,0,42,0.0,0
+1-4991,Jabodetabek,0,42,0.0,0
+1-4996,Luar Jabodetabek,0,42,0.0,0
+1-4996,Jabodetabek,0,42,0.0,0
+1-50,Luar Jabodetabek,0,42,0.0,0
+1-50,Jabodetabek,0,42,0.0,0
+1-5007,Luar Jabodetabek,0,42,0.0,0
+1-5007,Jabodetabek,0,42,0.0,0
+1-5008,Luar Jabodetabek,1,42,1.0,1
+1-5008,Jabodetabek,1,42,1.0,1
+1-5024,Luar Jabodetabek,1,42,1.0,1
+1-5024,Jabodetabek,1,42,1.0,1
+1-5027,Luar Jabodetabek,0,42,0.0,0
+1-5027,Jabodetabek,0,42,0.0,0
+1-5033,Luar Jabodetabek,0,42,0.0,0
+1-5033,Jabodetabek,1,42,1.0,1
+1-5037,Luar Jabodetabek,0,42,0.0,0
+1-5037,Jabodetabek,0,42,0.0,0
+1-5055,Luar Jabodetabek,0,42,0.0,0
+1-5055,Jabodetabek,0,42,1.0,1
+1-5061,Luar Jabodetabek,1,42,0.0,0
+1-5061,Jabodetabek,1,42,0.0,0
+1-5096,Luar Jabodetabek,1,42,1.0,1
+1-5096,Jabodetabek,0,42,1.0,1
+1-5102,Luar Jabodetabek,1,42,1.0,1
+1-5102,Jabodetabek,1,42,1.0,1
+1-5159,Luar Jabodetabek,1,42,1.0,1
+1-5159,Jabodetabek,1,42,1.0,1
+1-5185,Luar Jabodetabek,1,42,1.0,1
+1-5199,Luar Jabodetabek,0,42,0.0,0
+1-5199,Jabodetabek,0,42,0.0,0
+1-52,Luar Jabodetabek,1,42,1.0,1
+1-52,Jabodetabek,1,42,1.0,1
+1-5219,Luar Jabodetabek,1,42,0.0,0
+1-5248,Luar Jabodetabek,0,42,0.0,0
+1-5248,Jabodetabek,0,42,0.0,0
+1-5254,Luar Jabodetabek,1,42,1.0,1
+1-5254,Jabodetabek,0,42,1.0,1
+1-5255,Luar Jabodetabek,1,42,1.0,1
+1-5255,Jabodetabek,0,42,1.0,1
+1-5258,Luar Jabodetabek,1,42,1.0,1
+1-5258,Jabodetabek,1,42,1.0,1
+1-5270,Luar Jabodetabek,1,42,1.0,1
+1-5270,Jabodetabek,1,42,1.0,1
+1-528,Luar Jabodetabek,0,42,0.0,0
+1-528,Jabodetabek,0,42,0.0,0
+1-5299,Luar Jabodetabek,1,42,1.0,1
+1-5299,Jabodetabek,0,42,1.0,1
+1-5305,Luar Jabodetabek,0,42,0.0,0
+1-5305,Jabodetabek,0,42,0.0,0
+1-5312,Luar Jabodetabek,1,42,1.0,1
+1-5312,Jabodetabek,1,42,1.0,1
+1-5314,Luar Jabodetabek,1,42,1.0,1
+1-5314,Jabodetabek,0,42,1.0,1
+1-5324,Luar Jabodetabek,0,42,0.0,0
+1-5324,Jabodetabek,1,42,0.0,0
+1-5332,Luar Jabodetabek,1,42,1.0,1
+1-5332,Jabodetabek,1,42,1.0,1
+1-5356,Luar Jabodetabek,1,42,1.0,1
+1-5356,Jabodetabek,1,42,1.0,1
+1-5373,Luar Jabodetabek,0,42,1.0,1
+1-5373,Jabodetabek,0,42,1.0,1
+1-5389,Luar Jabodetabek,1,42,1.0,1
+1-5389,Jabodetabek,1,42,1.0,1
+1-5392,Luar Jabodetabek,1,42,1.0,1
+1-5392,Jabodetabek,1,42,1.0,1
+1-5408,Luar Jabodetabek,1,42,1.0,1
+1-5408,Jabodetabek,0,42,1.0,1
+1-5410,Luar Jabodetabek,1,42,1.0,1
+1-5410,Jabodetabek,1,42,1.0,1
+1-5412,Luar Jabodetabek,1,42,0.0,0
+1-5412,Jabodetabek,0,42,1.0,1
+1-5432,Luar Jabodetabek,1,42,1.0,1
+1-5432,Jabodetabek,1,42,1.0,1
+1-5437,Luar Jabodetabek,1,42,1.0,1
+1-5437,Jabodetabek,0,42,1.0,1
+1-544,Luar Jabodetabek,1,42,1.0,1
+1-544,Jabodetabek,0,42,1.0,1
+1-5443,Luar Jabodetabek,0,42,0.0,0
+1-5443,Jabodetabek,0,42,0.0,0
+1-5472,Luar Jabodetabek,1,42,0.0,0
+1-5472,Jabodetabek,1,42,0.0,0
+1-548,Luar Jabodetabek,0,42,0.0,0
+1-548,Jabodetabek,0,42,0.0,0
+1-5480,Luar Jabodetabek,1,42,1.0,1
+1-5480,Jabodetabek,1,42,1.0,1
+1-5482,Luar Jabodetabek,0,42,1.0,1
+1-5482,Jabodetabek,1,42,1.0,1
+1-5483,Luar Jabodetabek,1,42,0.0,0
+1-5483,Jabodetabek,0,42,0.0,0
+1-5491,Luar Jabodetabek,1,42,1.0,1
+1-5491,Jabodetabek,1,42,1.0,1
+1-5500,Jabodetabek,0,42,0.0,0
+1-5500,Luar Jabodetabek,0,42,0.0,0
+1-5505,Luar Jabodetabek,0,42,0.0,0
+1-5534,Luar Jabodetabek,0,42,0.0,0
+1-5534,Jabodetabek,0,42,0.0,0
+1-5537,Luar Jabodetabek,0,42,0.0,0
+1-5537,Jabodetabek,0,42,0.0,0
+1-5543,Luar Jabodetabek,0,42,0.0,0
+1-5543,Jabodetabek,0,42,0.0,0
+1-5544,Luar Jabodetabek,0,42,0.0,0
+1-5544,Jabodetabek,0,42,0.0,0
+1-5569,Luar Jabodetabek,0,42,0.0,0
+1-5569,Jabodetabek,0,42,0.0,0
+1-5586,Luar Jabodetabek,0,42,0.0,0
+1-5586,Jabodetabek,0,42,0.0,0
+1-5587,Luar Jabodetabek,0,42,0.0,0
+1-5587,Jabodetabek,0,42,0.0,0
+1-5590,Luar Jabodetabek,1,42,0.0,0
+1-5590,Jabodetabek,1,42,0.0,0
+1-5595,Luar Jabodetabek,0,42,0.0,0
+1-5595,Jabodetabek,0,42,0.0,0
+1-5598,Luar Jabodetabek,0,42,0.0,0
+1-5598,Jabodetabek,0,42,0.0,0
+1-56,Luar Jabodetabek,0,42,0.0,0
+1-56,Jabodetabek,0,42,0.0,0
+1-560,Luar Jabodetabek,0,42,0.0,0
+1-560,Jabodetabek,0,42,0.0,0
+1-5607,Luar Jabodetabek,0,42,0.0,0
+1-5607,Jabodetabek,1,42,0.0,0
+1-5630,Luar Jabodetabek,0,42,1.0,1
+1-5630,Jabodetabek,1,42,1.0,1
+1-5639,Luar Jabodetabek,0,42,0.0,0
+1-5639,Jabodetabek,0,42,0.0,0
+1-5640,Luar Jabodetabek,1,42,1.0,1
+1-5640,Jabodetabek,1,42,1.0,1
+1-5653,Luar Jabodetabek,1,42,1.0,1
+1-5653,Jabodetabek,0,42,1.0,1
+1-5669,Luar Jabodetabek,1,42,1.0,1
+1-5669,Jabodetabek,1,42,1.0,1
+1-5686,Luar Jabodetabek,1,42,1.0,1
+1-5686,Jabodetabek,1,42,1.0,1
+1-5713,Luar Jabodetabek,0,42,0.0,0
+1-5713,Jabodetabek,1,42,0.0,0
+1-5731,Luar Jabodetabek,0,42,0.0,0
+1-5731,Jabodetabek,0,42,0.0,0
+1-5741,Luar Jabodetabek,1,42,1.0,1
+1-5741,Jabodetabek,1,42,1.0,1
+1-5745,Luar Jabodetabek,1,42,1.0,1
+1-5745,Jabodetabek,1,42,1.0,1
+1-5758,Luar Jabodetabek,0,42,0.0,0
+1-5758,Jabodetabek,0,42,0.0,0
+1-5763,Luar Jabodetabek,0,42,0.0,0
+1-5763,Jabodetabek,0,42,0.0,0
+1-5768,Luar Jabodetabek,0,42,0.0,0
+1-5768,Jabodetabek,0,42,0.0,0
+1-578,Luar Jabodetabek,0,42,0.0,0
+1-578,Jabodetabek,0,42,0.0,0
+1-5798,Luar Jabodetabek,1,42,0.0,0
+1-5798,Jabodetabek,0,42,0.0,0
+1-5816,Luar Jabodetabek,0,42,0.0,0
+1-5816,Jabodetabek,0,42,0.0,0
+1-5830,Luar Jabodetabek,0,42,0.0,0
+1-5830,Jabodetabek,0,42,0.0,0
+1-5866,Luar Jabodetabek,0,42,1.0,1
+1-5866,Jabodetabek,0,42,1.0,1
+1-5871,Luar Jabodetabek,0,42,0.0,0
+1-5871,Jabodetabek,0,42,1.0,1
+1-5876,Luar Jabodetabek,0,42,0.0,0
+1-5876,Jabodetabek,0,42,0.0,0
+1-5881,Luar Jabodetabek,1,42,1.0,1
+1-5881,Jabodetabek,1,42,1.0,1
+1-5885,Luar Jabodetabek,0,42,0.0,0
+1-5885,Jabodetabek,0,42,0.0,0
+1-5890,Luar Jabodetabek,1,42,1.0,1
+1-5890,Jabodetabek,1,42,1.0,1
+1-5904,Luar Jabodetabek,0,42,0.0,0
+1-5904,Jabodetabek,0,42,0.0,0
+1-5914,Luar Jabodetabek,1,42,1.0,1
+1-5914,Jabodetabek,0,42,0.0,0
+1-5917,Luar Jabodetabek,0,42,0.0,0
+1-5917,Jabodetabek,0,42,0.0,0
+1-5920,Luar Jabodetabek,1,42,1.0,1
+1-5928,Luar Jabodetabek,0,42,0.0,0
+1-5928,Jabodetabek,0,42,1.0,1
+1-5945,Luar Jabodetabek,0,42,0.0,0
+1-5945,Jabodetabek,0,42,0.0,0
+1-5963,Luar Jabodetabek,0,42,0.0,0
+1-5963,Jabodetabek,0,42,0.0,0
+1-5974,Luar Jabodetabek,0,42,0.0,0
+1-5974,Jabodetabek,0,42,0.0,0
+1-5975,Luar Jabodetabek,1,42,1.0,1
+1-5975,Jabodetabek,0,42,1.0,1
+1-6008,Jabodetabek,1,42,1.0,1
+1-6008,Luar Jabodetabek,1,42,1.0,1
+1-6013,Jabodetabek,1,42,0.0,0
+1-6013,Luar Jabodetabek,0,42,0.0,0
+1-6028,Jabodetabek,1,42,1.0,1
+1-6028,Luar Jabodetabek,1,42,1.0,1
+1-6036,Jabodetabek,0,42,1.0,1
+1-6036,Luar Jabodetabek,0,42,0.0,0
+1-6041,Jabodetabek,1,42,0.0,0
+1-6042,Jabodetabek,1,42,1.0,1
+1-6042,Luar Jabodetabek,1,42,1.0,1
+1-6050,Jabodetabek,0,42,0.0,0
+1-6050,Luar Jabodetabek,0,42,0.0,0
+1-6065,Jabodetabek,0,42,0.0,0
+1-6065,Luar Jabodetabek,0,42,0.0,0
+1-6076,Jabodetabek,1,42,1.0,1
+1-6076,Luar Jabodetabek,1,42,1.0,1
+1-6087,Jabodetabek,1,42,1.0,1
+1-6087,Luar Jabodetabek,1,42,1.0,1
+1-6125,Jabodetabek,1,42,1.0,1
+1-6125,Luar Jabodetabek,1,42,1.0,1
+1-6134,Jabodetabek,1,42,0.0,0
+1-6134,Luar Jabodetabek,1,42,1.0,1
+1-6136,Jabodetabek,0,42,0.0,0
+1-6136,Luar Jabodetabek,0,42,0.0,0
+1-615,Luar Jabodetabek,0,42,0.0,0
+1-615,Jabodetabek,0,42,0.0,0
+1-6165,Jabodetabek,1,42,1.0,1
+1-6165,Luar Jabodetabek,1,42,1.0,1
+1-6173,Jabodetabek,1,42,1.0,1
+1-6173,Luar Jabodetabek,1,42,1.0,1
+1-6177,Jabodetabek,1,42,0.0,0
+1-6177,Luar Jabodetabek,0,42,0.0,0
+1-6178,Jabodetabek,1,42,0.0,0
+1-6178,Luar Jabodetabek,1,42,0.0,0
+1-6185,Jabodetabek,1,42,1.0,1
+1-6185,Luar Jabodetabek,1,42,1.0,1
+1-6186,Jabodetabek,1,42,1.0,1
+1-6186,Luar Jabodetabek,1,42,1.0,1
+1-624,Luar Jabodetabek,0,42,0.0,0
+1-624,Jabodetabek,0,42,0.0,0
+1-6261,Jabodetabek,1,42,1.0,1
+1-6261,Luar Jabodetabek,0,42,1.0,1
+1-6329,Jabodetabek,0,42,0.0,0
+1-6329,Luar Jabodetabek,0,42,0.0,0
+1-6340,Jabodetabek,1,42,1.0,1
+1-6340,Luar Jabodetabek,1,42,1.0,1
+1-6354,Jabodetabek,1,42,1.0,1
+1-6354,Luar Jabodetabek,1,42,1.0,1
+1-6356,Jabodetabek,0,42,0.0,0
+1-6356,Luar Jabodetabek,0,42,0.0,0
+1-6366,Jabodetabek,1,42,1.0,1
+1-6366,Luar Jabodetabek,1,42,1.0,1
+1-6381,Jabodetabek,0,42,0.0,0
+1-6381,Luar Jabodetabek,0,42,0.0,0
+1-6385,Jabodetabek,0,42,0.0,0
+1-6385,Luar Jabodetabek,0,42,0.0,0
+1-6424,Jabodetabek,0,42,0.0,0
+1-6424,Luar Jabodetabek,0,42,0.0,0
+1-6425,Jabodetabek,0,42,0.0,0
+1-6425,Luar Jabodetabek,0,42,0.0,0
+1-6448,Jabodetabek,0,42,0.0,0
+1-6448,Luar Jabodetabek,0,42,0.0,0
+1-6460,Jabodetabek,0,42,0.0,0
+1-6460,Luar Jabodetabek,0,42,0.0,0
+1-6462,Jabodetabek,0,42,0.0,0
+1-6462,Luar Jabodetabek,0,42,0.0,0
+1-6469,Jabodetabek,0,42,0.0,0
+1-6469,Luar Jabodetabek,0,42,0.0,0
+1-648,Luar Jabodetabek,0,42,0.0,0
+1-648,Jabodetabek,0,42,0.0,0
+1-6502,Jabodetabek,0,42,0.0,0
+1-6502,Luar Jabodetabek,0,42,0.0,0
+1-6509,Jabodetabek,0,42,0.0,0
+1-6509,Luar Jabodetabek,0,42,0.0,0
+1-651,Luar Jabodetabek,0,42,0.0,0
+1-651,Jabodetabek,0,42,0.0,0
+1-6512,Jabodetabek,0,42,0.0,0
+1-6512,Luar Jabodetabek,0,42,0.0,0
+1-6528,Jabodetabek,1,42,1.0,1
+1-6535,Jabodetabek,0,42,0.0,0
+1-6535,Luar Jabodetabek,0,42,0.0,0
+1-6543,Jabodetabek,1,42,1.0,1
+1-6543,Luar Jabodetabek,1,42,1.0,1
+1-6576,Jabodetabek,1,42,1.0,1
+1-6576,Luar Jabodetabek,0,42,1.0,1
+1-6602,Jabodetabek,1,42,1.0,1
+1-6602,Luar Jabodetabek,0,42,1.0,1
+1-663,Luar Jabodetabek,1,42,1.0,1
+1-663,Jabodetabek,0,42,1.0,1
+1-6639,Jabodetabek,1,42,1.0,1
+1-6639,Luar Jabodetabek,1,42,1.0,1
+1-6640,Jabodetabek,1,42,0.0,0
+1-6640,Luar Jabodetabek,1,42,0.0,0
+1-6653,Jabodetabek,0,42,0.0,0
+1-6653,Luar Jabodetabek,0,42,0.0,0
+1-6670,Jabodetabek,1,42,1.0,1
+1-6684,Jabodetabek,0,42,1.0,1
+1-6684,Luar Jabodetabek,0,42,1.0,1
+1-669,Luar Jabodetabek,0,42,0.0,0
+1-669,Jabodetabek,0,42,0.0,0
+1-6691,Jabodetabek,1,42,1.0,1
+1-6691,Luar Jabodetabek,0,42,1.0,1
+1-6707,Jabodetabek,0,42,0.0,0
+1-6707,Luar Jabodetabek,0,42,0.0,0
+1-672,Luar Jabodetabek,0,42,1.0,1
+1-672,Jabodetabek,0,42,1.0,1
+1-6720,Jabodetabek,1,42,1.0,1
+1-6720,Luar Jabodetabek,1,42,1.0,1
+1-6738,Jabodetabek,0,42,0.0,0
+1-6738,Luar Jabodetabek,0,42,0.0,0
+1-6741,Jabodetabek,0,42,0.0,0
+1-6741,Luar Jabodetabek,0,42,0.0,0
+1-6764,Jabodetabek,0,42,0.0,0
+1-6764,Luar Jabodetabek,0,42,0.0,0
+1-6775,Jabodetabek,0,42,0.0,0
+1-6775,Luar Jabodetabek,0,42,0.0,0
+1-68,Luar Jabodetabek,1,42,1.0,1
+1-68,Jabodetabek,0,42,1.0,1
+1-680,Luar Jabodetabek,0,42,1.0,1
+1-680,Jabodetabek,0,42,1.0,1
+1-6810,Jabodetabek,0,42,0.0,0
+1-6810,Luar Jabodetabek,0,42,0.0,0
+1-6812,Jabodetabek,0,42,0.0,0
+1-6812,Luar Jabodetabek,0,42,0.0,0
+1-6871,Jabodetabek,1,42,0.0,0
+1-6871,Luar Jabodetabek,1,42,0.0,0
+1-6878,Jabodetabek,0,42,0.0,0
+1-6939,Jabodetabek,0,42,0.0,0
+1-6939,Luar Jabodetabek,0,42,0.0,0
+1-6951,Jabodetabek,1,42,0.0,0
+1-6951,Luar Jabodetabek,0,42,0.0,0
+1-6954,Jabodetabek,0,42,1.0,1
+1-6954,Luar Jabodetabek,1,42,0.0,0
+1-6967,Jabodetabek,0,42,0.0,0
+1-6967,Luar Jabodetabek,0,42,0.0,0
+1-752,Luar Jabodetabek,0,42,0.0,0
+1-752,Jabodetabek,0,42,0.0,0
+1-81,Luar Jabodetabek,1,42,1.0,1
+1-81,Jabodetabek,0,42,1.0,1
+1-812,Luar Jabodetabek,0,42,0.0,0
+1-812,Jabodetabek,0,42,0.0,0
+1-848,Luar Jabodetabek,0,42,0.0,0
+1-848,Jabodetabek,0,42,0.0,0
+1-896,Luar Jabodetabek,0,42,0.0,0
+1-896,Jabodetabek,0,42,0.0,0
+1-906,Luar Jabodetabek,0,42,0.0,0
+1-906,Jabodetabek,0,42,0.0,0
+1-907,Luar Jabodetabek,0,42,0.0,0
+1-907,Jabodetabek,0,42,0.0,0
+1-923,Luar Jabodetabek,0,42,0.0,0
+1-923,Jabodetabek,0,42,0.0,0
+1-934,Luar Jabodetabek,0,42,0.0,0
+1-934,Jabodetabek,0,42,0.0,0
+1-937,Luar Jabodetabek,0,42,0.0,0
+1-937,Jabodetabek,0,42,0.0,0
+1-959,Luar Jabodetabek,0,42,1.0,1
+1-959,Jabodetabek,0,42,1.0,1
+1-99,Luar Jabodetabek,0,42,0.0,0
+1-99,Jabodetabek,0,42,0.0,0
+101-1,Jabodetabek,0,42,0.0,0
+101-1,Luar Jabodetabek,0,42,0.0,0
+101-14,Jabodetabek,0,42,0.0,0
+101-14,Luar Jabodetabek,0,42,0.0,0
+101-31,Jabodetabek,1,42,1.0,1
+101-31,Luar Jabodetabek,1,42,1.0,1
+101-40,Jabodetabek,0,42,0.0,0
+101-40,Luar Jabodetabek,0,42,0.0,0
+101-54,Jabodetabek,1,42,1.0,1
+101-54,Luar Jabodetabek,1,42,1.0,1
+101-67,Jabodetabek,1,42,1.0,1
+101-67,Luar Jabodetabek,1,42,1.0,1
+101-76,Jabodetabek,0,42,0.0,0
+101-76,Luar Jabodetabek,0,42,0.0,0
+101-9,Jabodetabek,0,42,1.0,1
+101-9,Luar Jabodetabek,0,42,0.0,0
+102-28,Jabodetabek,0,42,0.0,0
+102-28,Luar Jabodetabek,0,42,0.0,0
+102-36,Jabodetabek,1,42,1.0,1
+102-36,Luar Jabodetabek,0,42,1.0,1
+102-37,Jabodetabek,1,42,1.0,1
+102-37,Luar Jabodetabek,1,42,1.0,1
+102-41,Jabodetabek,1,42,1.0,1
+102-41,Luar Jabodetabek,1,42,1.0,1
+102-53,Jabodetabek,0,42,1.0,1
+102-53,Luar Jabodetabek,0,42,1.0,1
+102-59,Jabodetabek,0,42,1.0,1
+102-59,Luar Jabodetabek,1,42,1.0,1
+102-67,Jabodetabek,0,42,0.0,0
+102-67,Luar Jabodetabek,0,42,0.0,0
+102-73,Jabodetabek,0,42,0.0,0
+102-73,Luar Jabodetabek,0,42,0.0,0
+102-89,Jabodetabek,0,42,0.0,0
+102-89,Luar Jabodetabek,0,42,0.0,0
+103-108,Jabodetabek,0,42,0.0,0
+103-108,Luar Jabodetabek,0,42,0.0,0
+103-113,Jabodetabek,0,42,0.0,0
+103-113,Luar Jabodetabek,0,42,0.0,0
+103-124,Luar Jabodetabek,0,42,0.0,0
+103-124,Jabodetabek,0,42,0.0,0
+103-189,Jabodetabek,1,42,1.0,1
+103-189,Luar Jabodetabek,1,42,1.0,1
+103-239,Jabodetabek,0,42,0.0,0
+103-239,Luar Jabodetabek,0,42,0.0,0
+103-249,Jabodetabek,0,42,0.0,0
+103-249,Luar Jabodetabek,0,42,0.0,0
+103-26,Jabodetabek,1,42,1.0,1
+103-26,Luar Jabodetabek,0,42,1.0,1
+103-49,Jabodetabek,0,42,0.0,0
+103-49,Luar Jabodetabek,0,42,0.0,0
+103-74,Jabodetabek,0,42,1.0,1
+103-74,Luar Jabodetabek,0,42,1.0,1
+103-80,Jabodetabek,0,42,0.0,0
+103-80,Luar Jabodetabek,0,42,0.0,0
+103-96,Jabodetabek,0,42,1.0,1
+103-96,Luar Jabodetabek,1,42,1.0,1
+2-10052,Jabodetabek,0,42,0.0,0
+2-10070,Jabodetabek,0,42,0.0,0
+2-10080,Jabodetabek,0,42,0.0,0
+2-10102,Luar Jabodetabek,1,42,0.0,0
+2-10108,Luar Jabodetabek,0,42,0.0,0
+2-10129,Luar Jabodetabek,1,42,1.0,1
+2-10156,Luar Jabodetabek,0,42,0.0,0
+2-10208,Luar Jabodetabek,0,42,0.0,0
+2-10241,Luar Jabodetabek,0,42,0.0,0
+2-10250,Luar Jabodetabek,0,42,0.0,0
+2-10255,Luar Jabodetabek,0,42,1.0,1
+2-1029,Jabodetabek,1,42,0.0,0
+2-1029,Luar Jabodetabek,1,42,0.0,0
+2-10293,Luar Jabodetabek,0,42,0.0,0
+2-10301,Luar Jabodetabek,1,42,0.0,0
+2-10301,Jabodetabek,0,42,0.0,0
+2-10310,Luar Jabodetabek,0,42,0.0,0
+2-10310,Jabodetabek,0,42,0.0,0
+2-10311,Luar Jabodetabek,0,42,0.0,0
+2-10314,Luar Jabodetabek,1,42,0.0,0
+2-10329,Luar Jabodetabek,0,42,0.0,0
+2-10331,Luar Jabodetabek,0,42,0.0,0
+2-10368,Jabodetabek,0,42,0.0,0
+2-104,Jabodetabek,0,42,0.0,0
+2-1041,Jabodetabek,1,42,1.0,1
+2-1041,Luar Jabodetabek,1,42,1.0,1
+2-10421,Luar Jabodetabek,1,42,0.0,0
+2-10435,Luar Jabodetabek,0,42,0.0,0
+2-1044,Jabodetabek,1,42,1.0,1
+2-1044,Luar Jabodetabek,1,42,1.0,1
+2-10450,Luar Jabodetabek,0,42,0.0,0
+2-10452,Luar Jabodetabek,0,42,0.0,0
+2-10482,Luar Jabodetabek,1,42,1.0,1
+2-10482,Jabodetabek,1,42,1.0,1
+2-10484,Luar Jabodetabek,0,42,0.0,0
+2-10484,Jabodetabek,1,42,0.0,0
+2-10487,Luar Jabodetabek,1,42,0.0,0
+2-10487,Jabodetabek,0,42,0.0,0
+2-105,Jabodetabek,0,42,0.0,0
+2-105,Luar Jabodetabek,0,42,0.0,0
+2-1052,Jabodetabek,1,42,1.0,1
+2-1052,Luar Jabodetabek,1,42,1.0,1
+2-10529,Luar Jabodetabek,0,42,1.0,1
+2-10538,Luar Jabodetabek,0,42,0.0,0
+2-10540,Luar Jabodetabek,1,42,0.0,0
+2-10540,Jabodetabek,1,42,1.0,1
+2-10553,Luar Jabodetabek,1,42,0.0,0
+2-10553,Jabodetabek,0,42,0.0,0
+2-10567,Luar Jabodetabek,0,42,0.0,0
+2-10571,Luar Jabodetabek,0,42,0.0,0
+2-10590,Luar Jabodetabek,0,42,0.0,0
+2-10616,Luar Jabodetabek,1,42,1.0,1
+2-10616,Jabodetabek,1,42,1.0,1
+2-10628,Luar Jabodetabek,1,42,0.0,0
+2-10685,Luar Jabodetabek,0,42,0.0,0
+2-10701,Luar Jabodetabek,0,42,0.0,0
+2-10731,Luar Jabodetabek,1,42,0.0,0
+2-10731,Jabodetabek,1,42,0.0,0
+2-10743,Luar Jabodetabek,0,42,0.0,0
+2-10748,Luar Jabodetabek,0,42,0.0,0
+2-10771,Luar Jabodetabek,0,42,0.0,0
+2-1079,Jabodetabek,0,42,0.0,0
+2-10803,Luar Jabodetabek,0,42,0.0,0
+2-10803,Jabodetabek,0,42,0.0,0
+2-10818,Luar Jabodetabek,1,42,1.0,1
+2-10818,Jabodetabek,1,42,1.0,1
+2-10848,Luar Jabodetabek,0,42,0.0,0
+2-10875,Luar Jabodetabek,0,42,0.0,0
+2-10897,Luar Jabodetabek,0,42,0.0,0
+2-10947,Jabodetabek,0,42,0.0,0
+2-10958,Jabodetabek,0,42,0.0,0
+2-10989,Jabodetabek,1,42,0.0,0
+2-11075,Jabodetabek,1,42,1.0,1
+2-11075,Luar Jabodetabek,1,42,1.0,1
+2-1111,Jabodetabek,0,42,1.0,1
+2-11122,Jabodetabek,0,42,0.0,0
+2-11123,Jabodetabek,0,42,0.0,0
+2-11134,Jabodetabek,0,42,0.0,0
+2-11164,Luar Jabodetabek,0,42,0.0,0
+2-11191,Luar Jabodetabek,0,42,0.0,0
+2-11191,Jabodetabek,0,42,0.0,0
+2-11215,Luar Jabodetabek,0,42,0.0,0
+2-11215,Jabodetabek,0,42,0.0,0
+2-1125,Jabodetabek,1,42,0.0,0
+2-1125,Luar Jabodetabek,1,42,0.0,0
+2-11267,Luar Jabodetabek,0,42,0.0,0
+2-11273,Jabodetabek,0,42,0.0,0
+2-11277,Jabodetabek,1,42,1.0,1
+2-11277,Luar Jabodetabek,0,42,1.0,1
+2-11294,Jabodetabek,0,42,0.0,0
+2-1130,Jabodetabek,1,42,1.0,1
+2-1130,Luar Jabodetabek,1,42,0.0,0
+2-11311,Jabodetabek,0,42,0.0,0
+2-11317,Jabodetabek,0,42,0.0,0
+2-11328,Jabodetabek,0,42,0.0,0
+2-1134,Jabodetabek,0,42,0.0,0
+2-1134,Luar Jabodetabek,0,42,0.0,0
+2-11352,Jabodetabek,0,42,0.0,0
+2-11362,Jabodetabek,0,42,0.0,0
+2-11383,Jabodetabek,0,42,0.0,0
+2-1139,Jabodetabek,1,42,1.0,1
+2-11422,Luar Jabodetabek,0,42,0.0,0
+2-11428,Luar Jabodetabek,0,42,0.0,0
+2-11435,Luar Jabodetabek,0,42,0.0,0
+2-11450,Luar Jabodetabek,0,42,0.0,0
+2-11456,Luar Jabodetabek,0,42,0.0,0
+2-11456,Jabodetabek,0,42,0.0,0
+2-11477,Luar Jabodetabek,0,42,0.0,0
+2-11494,Luar Jabodetabek,0,42,0.0,0
+2-11506,Luar Jabodetabek,0,42,0.0,0
+2-11518,Jabodetabek,0,42,0.0,0
+2-11522,Jabodetabek,0,42,0.0,0
+2-11552,Jabodetabek,0,42,0.0,0
+2-11571,Jabodetabek,1,42,0.0,0
+2-11590,Jabodetabek,0,42,0.0,0
+2-1160,Jabodetabek,0,42,0.0,0
+2-11633,Jabodetabek,0,42,0.0,0
+2-11649,Jabodetabek,0,42,0.0,0
+2-11655,Jabodetabek,0,42,0.0,0
+2-11662,Jabodetabek,1,42,0.0,0
+2-11688,Jabodetabek,0,42,0.0,0
+2-11697,Jabodetabek,0,42,0.0,0
+2-1175,Jabodetabek,0,42,0.0,0
+2-11759,Luar Jabodetabek,0,42,1.0,1
+2-11773,Luar Jabodetabek,0,42,1.0,1
+2-11812,Luar Jabodetabek,0,42,0.0,0
+2-11841,Luar Jabodetabek,0,42,1.0,1
+2-11841,Jabodetabek,1,42,1.0,1
+2-11856,Luar Jabodetabek,0,42,0.0,0
+2-1187,Jabodetabek,0,42,0.0,0
+2-1187,Luar Jabodetabek,0,42,0.0,0
+2-11876,Jabodetabek,0,42,0.0,0
+2-1191,Jabodetabek,1,42,1.0,1
+2-1191,Luar Jabodetabek,1,42,1.0,1
+2-11924,Jabodetabek,0,42,0.0,0
+2-11934,Jabodetabek,0,42,0.0,0
+2-11943,Jabodetabek,0,42,0.0,0
+2-11982,Jabodetabek,0,42,0.0,0
+2-11987,Jabodetabek,0,42,1.0,1
+2-1199,Jabodetabek,0,42,0.0,0
+2-12,Jabodetabek,0,42,0.0,0
+2-12,Luar Jabodetabek,0,42,0.0,0
+2-12014,Jabodetabek,0,42,0.0,0
+2-12014,Luar Jabodetabek,0,42,0.0,0
+2-1204,Jabodetabek,0,42,1.0,1
+2-12047,Jabodetabek,0,42,0.0,0
+2-12047,Luar Jabodetabek,0,42,0.0,0
+2-12056,Jabodetabek,0,42,0.0,0
+2-12056,Luar Jabodetabek,0,42,0.0,0
+2-12059,Jabodetabek,1,42,0.0,0
+2-12059,Luar Jabodetabek,0,42,0.0,0
+2-12082,Jabodetabek,0,42,0.0,0
+2-12092,Jabodetabek,0,42,0.0,0
+2-121,Jabodetabek,0,42,0.0,0
+2-12127,Luar Jabodetabek,0,42,0.0,0
+2-12127,Jabodetabek,0,42,0.0,0
+2-12155,Luar Jabodetabek,0,42,0.0,0
+2-1216,Jabodetabek,0,42,0.0,0
+2-12182,Luar Jabodetabek,0,42,0.0,0
+2-12182,Jabodetabek,0,42,0.0,0
+2-1220,Jabodetabek,0,42,0.0,0
+2-12204,Luar Jabodetabek,0,42,0.0,0
+2-1221,Jabodetabek,0,42,0.0,0
+2-12237,Jabodetabek,0,42,0.0,0
+2-12240,Jabodetabek,0,42,0.0,0
+2-12242,Jabodetabek,0,42,1.0,1
+2-12243,Jabodetabek,0,42,0.0,0
+2-12244,Jabodetabek,1,42,1.0,1
+2-12251,Jabodetabek,0,42,1.0,1
+2-12252,Jabodetabek,0,42,0.0,0
+2-12255,Jabodetabek,0,42,0.0,0
+2-12264,Jabodetabek,0,42,0.0,0
+2-12270,Jabodetabek,0,42,0.0,0
+2-12289,Jabodetabek,0,42,0.0,0
+2-12297,Jabodetabek,0,42,0.0,0
+2-12315,Jabodetabek,0,42,0.0,0
+2-12319,Jabodetabek,0,42,0.0,0
+2-1234,Jabodetabek,0,42,0.0,0
+2-1234,Luar Jabodetabek,0,42,0.0,0
+2-12347,Luar Jabodetabek,0,42,0.0,0
+2-12352,Luar Jabodetabek,1,42,0.0,0
+2-1239,Jabodetabek,0,42,0.0,0
+2-12393,Luar Jabodetabek,0,42,0.0,0
+2-12411,Luar Jabodetabek,0,42,0.0,0
+2-12428,Luar Jabodetabek,0,42,0.0,0
+2-1243,Jabodetabek,0,42,0.0,0
+2-1243,Luar Jabodetabek,0,42,0.0,0
+2-12442,Luar Jabodetabek,0,42,0.0,0
+2-12442,Jabodetabek,0,42,0.0,0
+2-12449,Jabodetabek,0,42,0.0,0
+2-12449,Luar Jabodetabek,0,42,0.0,0
+2-12451,Jabodetabek,1,42,0.0,0
+2-12451,Luar Jabodetabek,0,42,0.0,0
+2-12453,Jabodetabek,0,42,0.0,0
+2-12461,Jabodetabek,1,42,0.0,0
+2-12533,Jabodetabek,0,42,0.0,0
+2-1255,Jabodetabek,0,42,0.0,0
+2-1255,Luar Jabodetabek,0,42,0.0,0
+2-12553,Luar Jabodetabek,1,42,1.0,1
+2-12562,Luar Jabodetabek,0,42,0.0,0
+2-12568,Luar Jabodetabek,0,42,0.0,0
+2-12589,Jabodetabek,0,42,0.0,0
+2-1262,Jabodetabek,1,42,1.0,1
+2-1262,Luar Jabodetabek,0,42,1.0,1
+2-12638,Luar Jabodetabek,0,42,0.0,0
+2-12638,Jabodetabek,1,42,0.0,0
+2-1264,Jabodetabek,1,42,0.0,0
+2-12655,Jabodetabek,0,42,1.0,1
+2-12713,Luar Jabodetabek,0,42,1.0,1
+2-12716,Luar Jabodetabek,0,42,0.0,0
+2-12731,Jabodetabek,0,42,0.0,0
+2-12733,Jabodetabek,0,42,0.0,0
+2-12741,Luar Jabodetabek,0,42,0.0,0
+2-12745,Luar Jabodetabek,0,42,0.0,0
+2-12755,Luar Jabodetabek,0,42,0.0,0
+2-12777,Jabodetabek,0,42,0.0,0
+2-12777,Luar Jabodetabek,0,42,0.0,0
+2-12784,Jabodetabek,1,42,1.0,1
+2-12784,Luar Jabodetabek,1,42,1.0,1
+2-12785,Jabodetabek,0,42,0.0,0
+2-12787,Jabodetabek,1,42,1.0,1
+2-12794,Luar Jabodetabek,0,42,1.0,1
+2-12804,Luar Jabodetabek,0,42,0.0,0
+2-12839,Jabodetabek,1,42,1.0,1
+2-12839,Luar Jabodetabek,0,42,1.0,1
+2-12853,Jabodetabek,0,42,0.0,0
+2-12880,Luar Jabodetabek,0,42,0.0,0
+2-12880,Jabodetabek,0,42,0.0,0
+2-12882,Luar Jabodetabek,0,42,0.0,0
+2-1289,Jabodetabek,1,42,0.0,0
+2-1289,Luar Jabodetabek,1,42,0.0,0
+2-12893,Jabodetabek,0,42,0.0,0
+2-12917,Luar Jabodetabek,0,42,0.0,0
+2-12919,Luar Jabodetabek,0,42,0.0,0
+2-12926,Luar Jabodetabek,0,42,0.0,0
+2-12938,Jabodetabek,0,42,0.0,0
+2-12949,Luar Jabodetabek,0,42,1.0,1
+2-12979,Jabodetabek,0,42,1.0,1
+2-12997,Jabodetabek,1,42,0.0,0
+2-130,Jabodetabek,1,42,0.0,0
+2-1306,Jabodetabek,1,42,0.0,0
+2-1306,Luar Jabodetabek,1,42,0.0,0
+2-1332,Jabodetabek,0,42,1.0,1
+2-1332,Luar Jabodetabek,0,42,1.0,1
+2-1347,Jabodetabek,1,42,0.0,0
+2-1347,Luar Jabodetabek,0,42,0.0,0
+2-135,Jabodetabek,1,42,1.0,1
+2-135,Luar Jabodetabek,0,42,0.0,0
+2-1352,Jabodetabek,0,42,0.0,0
+2-137,Jabodetabek,1,42,0.0,0
+2-137,Luar Jabodetabek,0,42,0.0,0
+2-1385,Jabodetabek,1,42,1.0,1
+2-1385,Luar Jabodetabek,1,42,1.0,1
+2-1423,Jabodetabek,1,42,0.0,0
+2-1436,Jabodetabek,0,42,0.0,0
+2-1444,Jabodetabek,1,42,0.0,0
+2-1444,Luar Jabodetabek,1,42,0.0,0
+2-1447,Jabodetabek,0,42,0.0,0
+2-1447,Luar Jabodetabek,1,42,0.0,0
+2-1451,Jabodetabek,0,42,0.0,0
+2-1454,Jabodetabek,0,42,0.0,0
+2-1462,Jabodetabek,0,42,0.0,0
+2-1471,Jabodetabek,1,42,0.0,0
+2-1471,Luar Jabodetabek,1,42,0.0,0
+2-1472,Jabodetabek,1,42,1.0,1
+2-1472,Luar Jabodetabek,1,42,1.0,1
+2-1477,Jabodetabek,0,42,0.0,0
+2-1485,Jabodetabek,1,42,1.0,1
+2-1485,Luar Jabodetabek,1,42,1.0,1
+2-150,Jabodetabek,0,42,0.0,0
+2-151,Jabodetabek,1,42,1.0,1
+2-1558,Jabodetabek,1,42,0.0,0
+2-1558,Luar Jabodetabek,0,42,0.0,0
+2-157,Jabodetabek,0,42,0.0,0
+2-1588,Jabodetabek,0,42,0.0,0
+2-1600,Jabodetabek,0,42,0.0,0
+2-1610,Jabodetabek,0,42,1.0,1
+2-1646,Jabodetabek,0,42,1.0,1
+2-1646,Luar Jabodetabek,1,42,1.0,1
+2-1650,Jabodetabek,1,42,1.0,1
+2-1650,Luar Jabodetabek,1,42,1.0,1
+2-1656,Jabodetabek,0,42,0.0,0
+2-1656,Luar Jabodetabek,0,42,0.0,0
+2-166,Jabodetabek,0,42,0.0,0
+2-166,Luar Jabodetabek,0,42,0.0,0
+2-1660,Jabodetabek,0,42,0.0,0
+2-1669,Jabodetabek,1,42,0.0,0
+2-1669,Luar Jabodetabek,1,42,0.0,0
+2-167,Jabodetabek,0,42,1.0,1
+2-167,Luar Jabodetabek,0,42,1.0,1
+2-1689,Jabodetabek,0,42,0.0,0
+2-1689,Luar Jabodetabek,1,42,0.0,0
+2-1691,Jabodetabek,1,42,1.0,1
+2-1691,Luar Jabodetabek,1,42,1.0,1
+2-1721,Luar Jabodetabek,0,42,0.0,0
+2-1721,Jabodetabek,0,42,0.0,0
+2-1793,Luar Jabodetabek,0,42,0.0,0
+2-1793,Jabodetabek,0,42,0.0,0
+2-18,Jabodetabek,1,42,0.0,0
+2-18,Luar Jabodetabek,0,42,0.0,0
+2-1818,Luar Jabodetabek,0,42,0.0,0
+2-1819,Luar Jabodetabek,0,42,1.0,1
+2-1838,Luar Jabodetabek,0,42,0.0,0
+2-1892,Luar Jabodetabek,0,42,0.0,0
+2-1904,Luar Jabodetabek,0,42,0.0,0
+2-1909,Luar Jabodetabek,0,42,0.0,0
+2-1909,Jabodetabek,1,42,0.0,0
+2-1939,Luar Jabodetabek,0,42,1.0,1
+2-1955,Luar Jabodetabek,0,42,1.0,1
+2-197,Jabodetabek,0,42,0.0,0
+2-1977,Luar Jabodetabek,0,42,0.0,0
+2-1982,Luar Jabodetabek,0,42,0.0,0
+2-1988,Luar Jabodetabek,0,42,1.0,1
+2-1988,Jabodetabek,0,42,1.0,1
+2-2011,Luar Jabodetabek,0,42,0.0,0
+2-2017,Luar Jabodetabek,1,42,1.0,1
+2-2017,Jabodetabek,1,42,1.0,1
+2-2025,Luar Jabodetabek,0,42,0.0,0
+2-2028,Luar Jabodetabek,0,42,0.0,0
+2-2050,Luar Jabodetabek,0,42,0.0,0
+2-2050,Jabodetabek,0,42,0.0,0
+2-2055,Luar Jabodetabek,1,42,1.0,1
+2-2055,Jabodetabek,0,42,1.0,1
+2-2056,Luar Jabodetabek,0,42,1.0,1
+2-2056,Jabodetabek,1,42,1.0,1
+2-2065,Luar Jabodetabek,0,42,0.0,0
+2-2073,Luar Jabodetabek,0,42,1.0,1
+2-2073,Jabodetabek,0,42,1.0,1
+2-2077,Luar Jabodetabek,0,42,0.0,0
+2-2102,Luar Jabodetabek,0,42,0.0,0
+2-2113,Luar Jabodetabek,0,42,0.0,0
+2-2141,Luar Jabodetabek,0,42,1.0,1
+2-2146,Luar Jabodetabek,0,42,1.0,1
+2-2150,Luar Jabodetabek,0,42,0.0,0
+2-2156,Luar Jabodetabek,0,42,0.0,0
+2-2166,Luar Jabodetabek,0,42,0.0,0
+2-2255,Luar Jabodetabek,0,42,0.0,0
+2-2265,Luar Jabodetabek,0,42,1.0,1
+2-2281,Luar Jabodetabek,0,42,1.0,1
+2-2282,Luar Jabodetabek,0,42,0.0,0
+2-2286,Luar Jabodetabek,0,42,0.0,0
+2-2289,Luar Jabodetabek,0,42,0.0,0
+2-2294,Luar Jabodetabek,0,42,0.0,0
+2-2294,Jabodetabek,0,42,0.0,0
+2-233,Jabodetabek,1,42,0.0,0
+2-233,Luar Jabodetabek,0,42,0.0,0
+2-2380,Luar Jabodetabek,0,42,1.0,1
+2-2396,Luar Jabodetabek,0,42,0.0,0
+2-2399,Luar Jabodetabek,0,42,1.0,1
+2-2404,Luar Jabodetabek,0,42,0.0,0
+2-2410,Luar Jabodetabek,0,42,0.0,0
+2-2438,Luar Jabodetabek,1,42,1.0,1
+2-2438,Jabodetabek,1,42,1.0,1
+2-2465,Luar Jabodetabek,0,42,0.0,0
+2-2486,Luar Jabodetabek,0,42,0.0,0
+2-2488,Luar Jabodetabek,0,42,0.0,0
+2-2494,Luar Jabodetabek,0,42,1.0,1
+2-2494,Jabodetabek,1,42,1.0,1
+2-2495,Luar Jabodetabek,0,42,0.0,0
+2-2500,Luar Jabodetabek,0,42,1.0,1
+2-2500,Jabodetabek,0,42,0.0,0
+2-2508,Luar Jabodetabek,0,42,0.0,0
+2-252,Jabodetabek,1,42,0.0,0
+2-2520,Luar Jabodetabek,0,42,0.0,0
+2-2525,Luar Jabodetabek,0,42,1.0,1
+2-2528,Luar Jabodetabek,0,42,0.0,0
+2-2530,Luar Jabodetabek,0,42,0.0,0
+2-2534,Luar Jabodetabek,0,42,0.0,0
+2-255,Jabodetabek,1,42,1.0,1
+2-255,Luar Jabodetabek,0,42,1.0,1
+2-2556,Jabodetabek,0,42,0.0,0
+2-259,Jabodetabek,1,42,1.0,1
+2-259,Luar Jabodetabek,0,42,1.0,1
+2-2597,Jabodetabek,0,42,0.0,0
+2-2601,Jabodetabek,0,42,1.0,1
+2-2614,Jabodetabek,0,42,0.0,0
+2-2616,Jabodetabek,0,42,0.0,0
+2-2622,Jabodetabek,0,42,0.0,0
+2-2632,Jabodetabek,1,42,0.0,0
+2-2645,Jabodetabek,1,42,0.0,0
+2-2647,Jabodetabek,0,42,0.0,0
+2-2650,Jabodetabek,1,42,1.0,1
+2-2678,Jabodetabek,1,42,1.0,1
+2-2679,Jabodetabek,0,42,0.0,0
+2-2701,Jabodetabek,0,42,1.0,1
+2-2704,Jabodetabek,0,42,1.0,1
+2-2705,Jabodetabek,0,42,0.0,0
+2-2708,Jabodetabek,0,42,1.0,1
+2-2711,Jabodetabek,0,42,0.0,0
+2-273,Jabodetabek,0,42,0.0,0
+2-2731,Jabodetabek,0,42,0.0,0
+2-2740,Jabodetabek,0,42,0.0,0
+2-2741,Jabodetabek,0,42,0.0,0
+2-2750,Jabodetabek,0,42,1.0,1
+2-2757,Jabodetabek,0,42,0.0,0
+2-2768,Jabodetabek,1,42,1.0,1
+2-2770,Jabodetabek,0,42,0.0,0
+2-279,Jabodetabek,0,42,0.0,0
+2-279,Luar Jabodetabek,0,42,1.0,1
+2-2793,Jabodetabek,0,42,0.0,0
+2-2794,Jabodetabek,0,42,0.0,0
+2-2811,Jabodetabek,0,42,0.0,0
+2-2818,Jabodetabek,0,42,0.0,0
+2-2840,Jabodetabek,0,42,0.0,0
+2-2842,Jabodetabek,1,42,1.0,1
+2-2847,Jabodetabek,0,42,0.0,0
+2-2862,Jabodetabek,0,42,0.0,0
+2-2874,Jabodetabek,0,42,0.0,0
+2-288,Jabodetabek,0,42,0.0,0
+2-29,Jabodetabek,1,42,1.0,1
+2-29,Luar Jabodetabek,0,42,1.0,1
+2-2913,Jabodetabek,0,42,0.0,0
+2-2913,Luar Jabodetabek,0,42,0.0,0
+2-2918,Jabodetabek,0,42,0.0,0
+2-2921,Jabodetabek,0,42,0.0,0
+2-2942,Jabodetabek,0,42,0.0,0
+2-2954,Jabodetabek,1,42,1.0,1
+2-2954,Luar Jabodetabek,0,42,1.0,1
+2-296,Jabodetabek,0,42,0.0,0
+2-2969,Jabodetabek,1,42,1.0,1
+2-2969,Luar Jabodetabek,0,42,1.0,1
+2-2972,Jabodetabek,0,42,0.0,0
+2-2981,Jabodetabek,0,42,0.0,0
+2-301,Jabodetabek,0,42,0.0,0
+2-3022,Jabodetabek,0,42,0.0,0
+2-3039,Jabodetabek,0,42,1.0,1
+2-3060,Jabodetabek,0,42,0.0,0
+2-3071,Jabodetabek,0,42,0.0,0
+2-3093,Jabodetabek,0,42,0.0,0
+2-3097,Jabodetabek,0,42,0.0,0
+2-3109,Jabodetabek,0,42,0.0,0
+2-3120,Jabodetabek,1,42,1.0,1
+2-3126,Jabodetabek,0,42,0.0,0
+2-313,Jabodetabek,1,42,0.0,0
+2-315,Jabodetabek,0,42,0.0,0
+2-3171,Jabodetabek,0,42,0.0,0
+2-3173,Jabodetabek,0,42,0.0,0
+2-3175,Jabodetabek,0,42,0.0,0
+2-318,Jabodetabek,1,42,1.0,1
+2-318,Luar Jabodetabek,0,42,1.0,1
+2-319,Jabodetabek,1,42,0.0,0
+2-3194,Jabodetabek,0,42,0.0,0
+2-3226,Jabodetabek,0,42,0.0,0
+2-3227,Jabodetabek,0,42,1.0,1
+2-3255,Jabodetabek,0,42,1.0,1
+2-3307,Jabodetabek,0,42,0.0,0
+2-331,Jabodetabek,1,42,1.0,1
+2-3330,Jabodetabek,0,42,1.0,1
+2-3358,Jabodetabek,0,42,0.0,0
+2-3378,Luar Jabodetabek,1,42,1.0,1
+2-3378,Jabodetabek,1,42,1.0,1
+2-3379,Luar Jabodetabek,0,42,0.0,0
+2-338,Jabodetabek,1,42,1.0,1
+2-338,Luar Jabodetabek,0,42,1.0,1
+2-341,Jabodetabek,0,42,0.0,0
+2-3410,Luar Jabodetabek,0,42,0.0,0
+2-3421,Luar Jabodetabek,0,42,0.0,0
+2-3421,Jabodetabek,0,42,0.0,0
+2-3422,Luar Jabodetabek,0,42,0.0,0
+2-3434,Luar Jabodetabek,0,42,0.0,0
+2-3442,Luar Jabodetabek,1,42,1.0,1
+2-3459,Luar Jabodetabek,0,42,0.0,0
+2-3459,Jabodetabek,1,42,0.0,0
+2-3461,Luar Jabodetabek,0,42,1.0,1
+2-3466,Luar Jabodetabek,1,42,1.0,1
+2-3466,Jabodetabek,1,42,1.0,1
+2-3486,Luar Jabodetabek,1,42,1.0,1
+2-3486,Jabodetabek,1,42,1.0,1
+2-3496,Luar Jabodetabek,1,42,1.0,1
+2-3496,Jabodetabek,0,42,1.0,1
+2-35,Jabodetabek,1,42,1.0,1
+2-3500,Luar Jabodetabek,0,42,0.0,0
+2-3512,Luar Jabodetabek,1,42,1.0,1
+2-3514,Luar Jabodetabek,1,42,1.0,1
+2-3514,Jabodetabek,1,42,1.0,1
+2-3531,Luar Jabodetabek,0,42,0.0,0
+2-3536,Luar Jabodetabek,0,42,0.0,0
+2-3539,Luar Jabodetabek,0,42,0.0,0
+2-3557,Luar Jabodetabek,0,42,0.0,0
+2-3557,Jabodetabek,0,42,0.0,0
+2-356,Jabodetabek,1,42,0.0,0
+2-3567,Luar Jabodetabek,1,42,1.0,1
+2-3567,Jabodetabek,1,42,1.0,1
+2-3587,Luar Jabodetabek,1,42,1.0,1
+2-359,Jabodetabek,0,42,0.0,0
+2-36,Jabodetabek,1,42,1.0,1
+2-3613,Luar Jabodetabek,1,42,1.0,1
+2-3623,Luar Jabodetabek,0,42,0.0,0
+2-3633,Luar Jabodetabek,0,42,0.0,0
+2-3645,Luar Jabodetabek,1,42,1.0,1
+2-3645,Jabodetabek,1,42,1.0,1
+2-3648,Luar Jabodetabek,1,42,1.0,1
+2-3653,Luar Jabodetabek,1,42,1.0,1
+2-3659,Luar Jabodetabek,0,42,0.0,0
+2-3661,Luar Jabodetabek,1,42,1.0,1
+2-3661,Jabodetabek,1,42,1.0,1
+2-367,Jabodetabek,0,42,0.0,0
+2-367,Luar Jabodetabek,0,42,0.0,0
+2-3678,Luar Jabodetabek,0,42,0.0,0
+2-3680,Luar Jabodetabek,1,42,1.0,1
+2-3680,Jabodetabek,1,42,1.0,1
+2-3697,Luar Jabodetabek,1,42,1.0,1
+2-3697,Jabodetabek,1,42,1.0,1
+2-3698,Luar Jabodetabek,0,42,0.0,0
+2-3718,Luar Jabodetabek,0,42,0.0,0
+2-3722,Luar Jabodetabek,1,42,1.0,1
+2-3722,Jabodetabek,1,42,1.0,1
+2-3729,Luar Jabodetabek,0,42,0.0,0
+2-3730,Luar Jabodetabek,0,42,1.0,1
+2-3743,Luar Jabodetabek,0,42,0.0,0
+2-375,Jabodetabek,1,42,0.0,0
+2-3782,Luar Jabodetabek,0,42,1.0,1
+2-3801,Luar Jabodetabek,0,42,0.0,0
+2-3808,Luar Jabodetabek,1,42,1.0,1
+2-3808,Jabodetabek,1,42,1.0,1
+2-3809,Luar Jabodetabek,1,42,1.0,1
+2-3814,Luar Jabodetabek,0,42,0.0,0
+2-3824,Luar Jabodetabek,1,42,0.0,0
+2-383,Jabodetabek,1,42,1.0,1
+2-3839,Luar Jabodetabek,1,42,1.0,1
+2-3888,Luar Jabodetabek,1,42,0.0,0
+2-3906,Luar Jabodetabek,0,42,0.0,0
+2-3921,Luar Jabodetabek,0,42,1.0,1
+2-3929,Luar Jabodetabek,0,42,1.0,1
+2-3929,Jabodetabek,1,42,1.0,1
+2-3930,Luar Jabodetabek,0,42,0.0,0
+2-3939,Luar Jabodetabek,0,42,0.0,0
+2-3939,Jabodetabek,0,42,0.0,0
+2-396,Jabodetabek,0,42,0.0,0
+2-3974,Luar Jabodetabek,1,42,1.0,1
+2-3974,Jabodetabek,0,42,1.0,1
+2-3981,Luar Jabodetabek,0,42,1.0,1
+2-3998,Luar Jabodetabek,0,42,0.0,0
+2-4,Jabodetabek,1,42,0.0,0
+2-4,Luar Jabodetabek,0,42,0.0,0
+2-401,Jabodetabek,1,42,1.0,1
+2-4014,Luar Jabodetabek,0,42,0.0,0
+2-4022,Luar Jabodetabek,1,42,0.0,0
+2-4028,Luar Jabodetabek,0,42,0.0,0
+2-4037,Luar Jabodetabek,0,42,0.0,0
+2-4037,Jabodetabek,1,42,0.0,0
+2-4053,Luar Jabodetabek,0,42,0.0,0
+2-4064,Luar Jabodetabek,0,42,1.0,1
+2-4074,Luar Jabodetabek,1,42,1.0,1
+2-4074,Jabodetabek,1,42,1.0,1
+2-4094,Luar Jabodetabek,0,42,0.0,0
+2-4099,Luar Jabodetabek,1,42,1.0,1
+2-4099,Jabodetabek,1,42,1.0,1
+2-41,Jabodetabek,1,42,0.0,0
+2-4118,Luar Jabodetabek,1,42,1.0,1
+2-4121,Luar Jabodetabek,0,42,1.0,1
+2-4158,Luar Jabodetabek,0,42,0.0,0
+2-4180,Luar Jabodetabek,1,42,1.0,1
+2-4232,Jabodetabek,0,42,1.0,1
+2-424,Jabodetabek,0,42,0.0,0
+2-4242,Jabodetabek,0,42,0.0,0
+2-4248,Jabodetabek,1,42,1.0,1
+2-4252,Jabodetabek,1,42,1.0,1
+2-4254,Jabodetabek,1,42,1.0,1
+2-4256,Jabodetabek,0,42,1.0,1
+2-4265,Jabodetabek,0,42,0.0,0
+2-4266,Jabodetabek,0,42,1.0,1
+2-427,Jabodetabek,0,42,0.0,0
+2-427,Luar Jabodetabek,0,42,0.0,0
+2-428,Jabodetabek,1,42,0.0,0
+2-4293,Jabodetabek,0,42,0.0,0
+2-4309,Jabodetabek,0,42,0.0,0
+2-4340,Jabodetabek,0,42,0.0,0
+2-4363,Jabodetabek,0,42,0.0,0
+2-4373,Jabodetabek,0,42,0.0,0
+2-4377,Jabodetabek,0,42,0.0,0
+2-4378,Jabodetabek,0,42,0.0,0
+2-4398,Jabodetabek,0,42,1.0,1
+2-4401,Jabodetabek,0,42,0.0,0
+2-4402,Jabodetabek,0,42,1.0,1
+2-4407,Jabodetabek,0,42,0.0,0
+2-4411,Jabodetabek,0,42,0.0,0
+2-4418,Jabodetabek,0,42,0.0,0
+2-444,Jabodetabek,0,42,0.0,0
+2-449,Jabodetabek,1,42,0.0,0
+2-449,Luar Jabodetabek,0,42,0.0,0
+2-4522,Jabodetabek,0,42,0.0,0
+2-4547,Jabodetabek,0,42,0.0,0
+2-4559,Jabodetabek,0,42,0.0,0
+2-4565,Jabodetabek,1,42,1.0,1
+2-4585,Jabodetabek,1,42,1.0,1
+2-4588,Jabodetabek,0,42,0.0,0
+2-4607,Jabodetabek,0,42,0.0,0
+2-4627,Jabodetabek,0,42,1.0,1
+2-4664,Jabodetabek,0,42,0.0,0
+2-4669,Jabodetabek,0,42,0.0,0
+2-4678,Jabodetabek,1,42,0.0,0
+2-4686,Jabodetabek,1,42,1.0,1
+2-4697,Jabodetabek,0,42,0.0,0
+2-4702,Jabodetabek,1,42,1.0,1
+2-4735,Jabodetabek,0,42,0.0,0
+2-4742,Jabodetabek,0,42,0.0,0
+2-4757,Jabodetabek,1,42,1.0,1
+2-4757,Luar Jabodetabek,0,42,1.0,1
+2-4775,Jabodetabek,0,42,0.0,0
+2-478,Jabodetabek,0,42,0.0,0
+2-478,Luar Jabodetabek,0,42,0.0,0
+2-4782,Jabodetabek,0,42,1.0,1
+2-4790,Jabodetabek,0,42,0.0,0
+2-4796,Jabodetabek,0,42,1.0,1
+2-480,Jabodetabek,1,42,1.0,1
+2-485,Jabodetabek,0,42,0.0,0
+2-4853,Jabodetabek,0,42,1.0,1
+2-4876,Jabodetabek,0,42,0.0,0
+2-4897,Jabodetabek,0,42,1.0,1
+2-4898,Jabodetabek,0,42,0.0,0
+2-4923,Jabodetabek,0,42,0.0,0
+2-4929,Jabodetabek,0,42,1.0,1
+2-5012,Jabodetabek,0,42,0.0,0
+2-5023,Jabodetabek,0,42,0.0,0
+2-5131,Jabodetabek,0,42,0.0,0
+2-5144,Jabodetabek,0,42,0.0,0
+2-5145,Jabodetabek,0,42,0.0,0
+2-5149,Jabodetabek,0,42,1.0,1
+2-5152,Jabodetabek,0,42,1.0,1
+2-5158,Jabodetabek,0,42,0.0,0
+2-5177,Jabodetabek,0,42,0.0,0
+2-5213,Jabodetabek,0,42,0.0,0
+2-5221,Jabodetabek,0,42,1.0,1
+2-523,Jabodetabek,0,42,0.0,0
+2-5238,Jabodetabek,0,42,0.0,0
+2-5240,Jabodetabek,0,42,0.0,0
+2-5246,Jabodetabek,0,42,1.0,1
+2-5279,Jabodetabek,1,42,1.0,1
+2-5292,Jabodetabek,0,42,0.0,0
+2-5293,Jabodetabek,0,42,0.0,0
+2-5293,Luar Jabodetabek,0,42,0.0,0
+2-5304,Jabodetabek,0,42,1.0,1
+2-5309,Jabodetabek,1,42,1.0,1
+2-5309,Luar Jabodetabek,0,42,1.0,1
+2-531,Jabodetabek,1,42,1.0,1
+2-5312,Jabodetabek,0,42,0.0,0
+2-5314,Jabodetabek,0,42,0.0,0
+2-5322,Jabodetabek,1,42,0.0,0
+2-5362,Jabodetabek,1,42,1.0,1
+2-5362,Luar Jabodetabek,0,42,1.0,1
+2-5369,Jabodetabek,0,42,0.0,0
+2-5375,Jabodetabek,0,42,0.0,0
+2-5380,Jabodetabek,0,42,0.0,0
+2-5452,Jabodetabek,0,42,0.0,0
+2-5467,Jabodetabek,0,42,1.0,1
+2-549,Jabodetabek,1,42,0.0,0
+2-5524,Jabodetabek,1,42,1.0,1
+2-553,Jabodetabek,1,42,1.0,1
+2-5550,Jabodetabek,0,42,0.0,0
+2-560,Jabodetabek,1,42,1.0,1
+2-560,Luar Jabodetabek,0,42,1.0,1
+2-5602,Jabodetabek,0,42,0.0,0
+2-5616,Jabodetabek,0,42,1.0,1
+2-5618,Jabodetabek,0,42,0.0,0
+2-5620,Jabodetabek,0,42,0.0,0
+2-5623,Jabodetabek,0,42,0.0,0
+2-5645,Jabodetabek,0,42,1.0,1
+2-5650,Jabodetabek,0,42,0.0,0
+2-567,Jabodetabek,0,42,0.0,0
+2-5674,Jabodetabek,0,42,0.0,0
+2-5726,Jabodetabek,0,42,1.0,1
+2-5735,Jabodetabek,0,42,0.0,0
+2-575,Jabodetabek,1,42,1.0,1
+2-5794,Jabodetabek,0,42,0.0,0
+2-5811,Jabodetabek,0,42,0.0,0
+2-5838,Jabodetabek,0,42,0.0,0
+2-5842,Jabodetabek,0,42,0.0,0
+2-5866,Jabodetabek,0,42,0.0,0
+2-5869,Jabodetabek,0,42,1.0,1
+2-5877,Jabodetabek,0,42,0.0,0
+2-5890,Jabodetabek,0,42,0.0,0
+2-5896,Luar Jabodetabek,0,42,1.0,1
+2-5930,Luar Jabodetabek,0,42,0.0,0
+2-5934,Luar Jabodetabek,0,42,1.0,1
+2-5940,Luar Jabodetabek,0,42,0.0,0
+2-5940,Jabodetabek,1,42,0.0,0
+2-5958,Luar Jabodetabek,0,42,0.0,0
+2-5959,Luar Jabodetabek,0,42,0.0,0
+2-5963,Luar Jabodetabek,0,42,0.0,0
+2-5969,Luar Jabodetabek,1,42,1.0,1
+2-5969,Jabodetabek,1,42,1.0,1
+2-5972,Luar Jabodetabek,0,42,0.0,0
+2-5972,Jabodetabek,1,42,0.0,0
+2-5978,Luar Jabodetabek,0,42,0.0,0
+2-5992,Luar Jabodetabek,0,42,1.0,1
+2-5992,Jabodetabek,0,42,1.0,1
+2-6000,Luar Jabodetabek,0,42,0.0,0
+2-6015,Luar Jabodetabek,0,42,1.0,1
+2-6027,Luar Jabodetabek,0,42,1.0,1
+2-6029,Luar Jabodetabek,0,42,0.0,0
+2-6037,Luar Jabodetabek,0,42,0.0,0
+2-6049,Luar Jabodetabek,0,42,0.0,0
+2-6050,Luar Jabodetabek,0,42,0.0,0
+2-6053,Luar Jabodetabek,0,42,0.0,0
+2-6079,Luar Jabodetabek,0,42,0.0,0
+2-6086,Luar Jabodetabek,0,42,1.0,1
+2-6100,Luar Jabodetabek,0,42,0.0,0
+2-6109,Luar Jabodetabek,0,42,1.0,1
+2-6127,Luar Jabodetabek,0,42,0.0,0
+2-6148,Luar Jabodetabek,1,42,1.0,1
+2-6148,Jabodetabek,1,42,1.0,1
+2-6162,Luar Jabodetabek,0,42,0.0,0
+2-6176,Luar Jabodetabek,1,42,1.0,1
+2-6176,Jabodetabek,1,42,1.0,1
+2-6177,Luar Jabodetabek,0,42,0.0,0
+2-6182,Luar Jabodetabek,0,42,0.0,0
+2-6183,Luar Jabodetabek,0,42,0.0,0
+2-6198,Luar Jabodetabek,0,42,0.0,0
+2-6202,Luar Jabodetabek,0,42,0.0,0
+2-6203,Luar Jabodetabek,0,42,1.0,1
+2-6217,Luar Jabodetabek,0,42,0.0,0
+2-6222,Luar Jabodetabek,0,42,1.0,1
+2-6227,Luar Jabodetabek,1,42,1.0,1
+2-6227,Jabodetabek,1,42,1.0,1
+2-6255,Luar Jabodetabek,0,42,0.0,0
+2-6262,Luar Jabodetabek,0,42,0.0,0
+2-6266,Luar Jabodetabek,0,42,0.0,0
+2-6266,Jabodetabek,0,42,1.0,1
+2-6284,Luar Jabodetabek,0,42,0.0,0
+2-6292,Luar Jabodetabek,0,42,0.0,0
+2-6297,Luar Jabodetabek,0,42,0.0,0
+2-6332,Luar Jabodetabek,0,42,0.0,0
+2-6332,Jabodetabek,0,42,0.0,0
+2-6340,Luar Jabodetabek,0,42,0.0,0
+2-6343,Luar Jabodetabek,0,42,0.0,0
+2-6355,Luar Jabodetabek,0,42,0.0,0
+2-6372,Luar Jabodetabek,0,42,1.0,1
+2-6398,Luar Jabodetabek,0,42,0.0,0
+2-6398,Jabodetabek,0,42,0.0,0
+2-6413,Luar Jabodetabek,0,42,0.0,0
+2-6416,Luar Jabodetabek,0,42,0.0,0
+2-6416,Jabodetabek,0,42,0.0,0
+2-6439,Luar Jabodetabek,0,42,1.0,1
+2-6456,Luar Jabodetabek,0,42,0.0,0
+2-6464,Luar Jabodetabek,0,42,0.0,0
+2-6514,Luar Jabodetabek,0,42,0.0,0
+2-653,Jabodetabek,1,42,0.0,0
+2-6580,Luar Jabodetabek,0,42,0.0,0
+2-6585,Luar Jabodetabek,0,42,0.0,0
+2-6612,Luar Jabodetabek,0,42,1.0,1
+2-6623,Luar Jabodetabek,0,42,0.0,0
+2-663,Jabodetabek,0,42,0.0,0
+2-663,Luar Jabodetabek,0,42,0.0,0
+2-6647,Luar Jabodetabek,0,42,1.0,1
+2-6647,Jabodetabek,1,42,1.0,1
+2-6658,Luar Jabodetabek,0,42,0.0,0
+2-6676,Luar Jabodetabek,0,42,1.0,1
+2-6680,Luar Jabodetabek,0,42,1.0,1
+2-6684,Luar Jabodetabek,0,42,1.0,1
+2-6701,Luar Jabodetabek,0,42,0.0,0
+2-6704,Luar Jabodetabek,0,42,0.0,0
+2-6749,Jabodetabek,0,42,0.0,0
+2-680,Jabodetabek,1,42,1.0,1
+2-680,Luar Jabodetabek,0,42,1.0,1
+2-6812,Jabodetabek,0,42,0.0,0
+2-6813,Jabodetabek,0,42,0.0,0
+2-6817,Jabodetabek,0,42,1.0,1
+2-6836,Jabodetabek,0,42,0.0,0
+2-6960,Jabodetabek,0,42,0.0,0
+2-6964,Jabodetabek,0,42,0.0,0
+2-6967,Jabodetabek,0,42,1.0,1
+2-6978,Jabodetabek,0,42,0.0,0
+2-6979,Jabodetabek,0,42,0.0,0
+2-698,Jabodetabek,0,42,0.0,0
+2-7009,Jabodetabek,1,42,1.0,1
+2-701,Jabodetabek,0,42,0.0,0
+2-7026,Jabodetabek,0,42,0.0,0
+2-706,Jabodetabek,1,42,1.0,1
+2-7063,Jabodetabek,0,42,0.0,0
+2-7066,Jabodetabek,0,42,1.0,1
+2-7088,Jabodetabek,0,42,0.0,0
+2-7104,Jabodetabek,0,42,0.0,0
+2-7145,Jabodetabek,0,42,1.0,1
+2-7159,Jabodetabek,0,42,1.0,1
+2-7178,Jabodetabek,0,42,0.0,0
+2-7179,Jabodetabek,0,42,1.0,1
+2-7222,Jabodetabek,0,42,0.0,0
+2-7232,Jabodetabek,0,42,0.0,0
+2-7256,Jabodetabek,0,42,0.0,0
+2-7276,Jabodetabek,0,42,1.0,1
+2-7290,Jabodetabek,0,42,1.0,1
+2-7297,Jabodetabek,0,42,1.0,1
+2-7306,Jabodetabek,0,42,0.0,0
+2-7328,Jabodetabek,0,42,0.0,0
+2-7331,Jabodetabek,0,42,0.0,0
+2-7332,Jabodetabek,0,42,0.0,0
+2-7333,Jabodetabek,0,42,0.0,0
+2-7341,Jabodetabek,0,42,0.0,0
+2-7346,Jabodetabek,0,42,0.0,0
+2-7356,Jabodetabek,0,42,0.0,0
+2-7395,Jabodetabek,0,42,0.0,0
+2-7406,Jabodetabek,1,42,1.0,1
+2-7416,Jabodetabek,0,42,0.0,0
+2-742,Jabodetabek,0,42,1.0,1
+2-7420,Jabodetabek,0,42,1.0,1
+2-7445,Jabodetabek,0,42,0.0,0
+2-7469,Jabodetabek,0,42,0.0,0
+2-7508,Jabodetabek,0,42,0.0,0
+2-7510,Jabodetabek,0,42,0.0,0
+2-7513,Jabodetabek,0,42,0.0,0
+2-7530,Jabodetabek,0,42,0.0,0
+2-7531,Jabodetabek,0,42,0.0,0
+2-7539,Jabodetabek,0,42,1.0,1
+2-7555,Jabodetabek,0,42,0.0,0
+2-7558,Jabodetabek,0,42,0.0,0
+2-7565,Jabodetabek,0,42,0.0,0
+2-7565,Luar Jabodetabek,0,42,0.0,0
+2-7568,Jabodetabek,1,42,1.0,1
+2-7568,Luar Jabodetabek,0,42,1.0,1
+2-7582,Jabodetabek,1,42,1.0,1
+2-7582,Luar Jabodetabek,0,42,1.0,1
+2-7584,Jabodetabek,0,42,0.0,0
+2-7598,Jabodetabek,0,42,1.0,1
+2-7617,Jabodetabek,0,42,0.0,0
+2-7623,Jabodetabek,1,42,1.0,1
+2-7624,Jabodetabek,1,42,1.0,1
+2-7624,Luar Jabodetabek,0,42,1.0,1
+2-7627,Jabodetabek,1,42,1.0,1
+2-7627,Luar Jabodetabek,0,42,1.0,1
+2-7653,Jabodetabek,1,42,0.0,0
+2-7653,Luar Jabodetabek,0,42,0.0,0
+2-7669,Jabodetabek,1,42,1.0,1
+2-7669,Luar Jabodetabek,0,42,1.0,1
+2-768,Jabodetabek,0,42,0.0,0
+2-7692,Jabodetabek,1,42,1.0,1
+2-7707,Jabodetabek,0,42,0.0,0
+2-7711,Jabodetabek,0,42,0.0,0
+2-7722,Jabodetabek,1,42,1.0,1
+2-7722,Luar Jabodetabek,0,42,1.0,1
+2-7730,Jabodetabek,1,42,0.0,0
+2-7731,Jabodetabek,1,42,0.0,0
+2-7731,Luar Jabodetabek,0,42,0.0,0
+2-7735,Jabodetabek,0,42,0.0,0
+2-7735,Luar Jabodetabek,0,42,0.0,0
+2-7736,Jabodetabek,1,42,1.0,1
+2-7736,Luar Jabodetabek,0,42,1.0,1
+2-7739,Jabodetabek,0,42,0.0,0
+2-7739,Luar Jabodetabek,0,42,0.0,0
+2-7749,Jabodetabek,0,42,0.0,0
+2-776,Jabodetabek,0,42,1.0,1
+2-776,Luar Jabodetabek,0,42,1.0,1
+2-7767,Jabodetabek,1,42,0.0,0
+2-7767,Luar Jabodetabek,0,42,0.0,0
+2-7770,Jabodetabek,0,42,0.0,0
+2-7770,Luar Jabodetabek,0,42,0.0,0
+2-7788,Jabodetabek,0,42,0.0,0
+2-7788,Luar Jabodetabek,0,42,0.0,0
+2-7797,Jabodetabek,0,42,1.0,1
+2-7816,Jabodetabek,1,42,1.0,1
+2-7816,Luar Jabodetabek,0,42,1.0,1
+2-782,Jabodetabek,0,42,0.0,0
+2-7822,Jabodetabek,0,42,0.0,0
+2-7832,Jabodetabek,0,42,0.0,0
+2-7847,Jabodetabek,0,42,1.0,1
+2-7848,Jabodetabek,0,42,0.0,0
+2-7895,Jabodetabek,0,42,0.0,0
+2-7898,Jabodetabek,1,42,1.0,1
+2-7898,Luar Jabodetabek,0,42,1.0,1
+2-79,Jabodetabek,0,42,0.0,0
+2-79,Luar Jabodetabek,0,42,0.0,0
+2-7963,Jabodetabek,1,42,1.0,1
+2-7963,Luar Jabodetabek,0,42,1.0,1
+2-7968,Jabodetabek,1,42,1.0,1
+2-7973,Jabodetabek,0,42,0.0,0
+2-7973,Luar Jabodetabek,0,42,0.0,0
+2-7982,Jabodetabek,0,42,0.0,0
+2-8003,Jabodetabek,0,42,1.0,1
+2-8003,Luar Jabodetabek,0,42,1.0,1
+2-8021,Jabodetabek,0,42,0.0,0
+2-8054,Jabodetabek,0,42,0.0,0
+2-81,Jabodetabek,0,42,1.0,1
+2-8115,Jabodetabek,0,42,0.0,0
+2-812,Jabodetabek,0,42,0.0,0
+2-8141,Jabodetabek,0,42,0.0,0
+2-8142,Jabodetabek,0,42,1.0,1
+2-8142,Luar Jabodetabek,0,42,1.0,1
+2-8156,Jabodetabek,0,42,0.0,0
+2-8156,Luar Jabodetabek,0,42,0.0,0
+2-8168,Jabodetabek,0,42,0.0,0
+2-8217,Jabodetabek,0,42,0.0,0
+2-8254,Jabodetabek,0,42,0.0,0
+2-8255,Jabodetabek,1,42,0.0,0
+2-8261,Jabodetabek,0,42,1.0,1
+2-8261,Luar Jabodetabek,0,42,1.0,1
+2-8263,Jabodetabek,1,42,1.0,1
+2-8263,Luar Jabodetabek,0,42,1.0,1
+2-829,Jabodetabek,0,42,0.0,0
+2-8292,Jabodetabek,0,42,0.0,0
+2-8292,Luar Jabodetabek,0,42,0.0,0
+2-8308,Jabodetabek,1,42,1.0,1
+2-8308,Luar Jabodetabek,0,42,1.0,1
+2-8311,Jabodetabek,0,42,0.0,0
+2-8311,Luar Jabodetabek,0,42,0.0,0
+2-8323,Jabodetabek,1,42,0.0,0
+2-8331,Jabodetabek,0,42,0.0,0
+2-8357,Jabodetabek,0,42,0.0,0
+2-8361,Jabodetabek,0,42,0.0,0
+2-837,Jabodetabek,1,42,1.0,1
+2-841,Jabodetabek,1,42,1.0,1
+2-841,Luar Jabodetabek,0,42,1.0,1
+2-8410,Luar Jabodetabek,0,42,0.0,0
+2-8410,Jabodetabek,0,42,0.0,0
+2-8412,Luar Jabodetabek,0,42,0.0,0
+2-8413,Luar Jabodetabek,0,42,1.0,1
+2-8423,Luar Jabodetabek,0,42,0.0,0
+2-8423,Jabodetabek,0,42,0.0,0
+2-8433,Luar Jabodetabek,0,42,0.0,0
+2-8450,Luar Jabodetabek,0,42,1.0,1
+2-8450,Jabodetabek,1,42,1.0,1
+2-8496,Luar Jabodetabek,0,42,1.0,1
+2-8496,Jabodetabek,1,42,1.0,1
+2-8516,Luar Jabodetabek,0,42,1.0,1
+2-8516,Jabodetabek,1,42,1.0,1
+2-8543,Luar Jabodetabek,0,42,1.0,1
+2-8558,Luar Jabodetabek,0,42,0.0,0
+2-8558,Jabodetabek,0,42,1.0,1
+2-8562,Luar Jabodetabek,0,42,0.0,0
+2-8580,Luar Jabodetabek,0,42,1.0,1
+2-8597,Luar Jabodetabek,0,42,0.0,0
+2-8598,Luar Jabodetabek,0,42,1.0,1
+2-8618,Luar Jabodetabek,0,42,1.0,1
+2-8618,Jabodetabek,0,42,1.0,1
+2-8640,Luar Jabodetabek,1,42,1.0,1
+2-8642,Luar Jabodetabek,0,42,1.0,1
+2-8642,Jabodetabek,1,42,1.0,1
+2-8652,Luar Jabodetabek,0,42,1.0,1
+2-8659,Luar Jabodetabek,0,42,1.0,1
+2-8659,Jabodetabek,1,42,1.0,1
+2-8679,Luar Jabodetabek,0,42,0.0,0
+2-8680,Luar Jabodetabek,0,42,0.0,0
+2-8682,Luar Jabodetabek,0,42,0.0,0
+2-8684,Luar Jabodetabek,0,42,0.0,0
+2-869,Jabodetabek,1,42,0.0,0
+2-869,Luar Jabodetabek,1,42,0.0,0
+2-8703,Luar Jabodetabek,0,42,0.0,0
+2-8705,Luar Jabodetabek,1,42,1.0,1
+2-8716,Luar Jabodetabek,0,42,0.0,0
+2-8716,Jabodetabek,0,42,1.0,1
+2-8720,Luar Jabodetabek,0,42,1.0,1
+2-8730,Luar Jabodetabek,0,42,0.0,0
+2-8740,Luar Jabodetabek,0,42,0.0,0
+2-8748,Luar Jabodetabek,0,42,1.0,1
+2-8766,Luar Jabodetabek,0,42,0.0,0
+2-8789,Luar Jabodetabek,0,42,1.0,1
+2-8789,Jabodetabek,1,42,1.0,1
+2-8814,Luar Jabodetabek,0,42,1.0,1
+2-8837,Luar Jabodetabek,0,42,1.0,1
+2-8842,Luar Jabodetabek,0,42,0.0,0
+2-8853,Luar Jabodetabek,0,42,0.0,0
+2-8857,Luar Jabodetabek,0,42,0.0,0
+2-8861,Luar Jabodetabek,0,42,1.0,1
+2-8880,Luar Jabodetabek,0,42,1.0,1
+2-8886,Luar Jabodetabek,0,42,0.0,0
+2-8896,Luar Jabodetabek,0,42,1.0,1
+2-8914,Luar Jabodetabek,0,42,1.0,1
+2-8921,Luar Jabodetabek,0,42,1.0,1
+2-8929,Luar Jabodetabek,1,42,1.0,1
+2-8933,Luar Jabodetabek,1,42,1.0,1
+2-8933,Jabodetabek,1,42,1.0,1
+2-8937,Luar Jabodetabek,0,42,0.0,0
+2-8951,Luar Jabodetabek,0,42,1.0,1
+2-8965,Luar Jabodetabek,0,42,0.0,0
+2-8965,Jabodetabek,1,42,0.0,0
+2-8989,Luar Jabodetabek,1,42,0.0,0
+2-9008,Luar Jabodetabek,0,42,0.0,0
+2-9018,Luar Jabodetabek,1,42,1.0,1
+2-9018,Jabodetabek,1,42,1.0,1
+2-9041,Luar Jabodetabek,1,42,0.0,0
+2-9041,Jabodetabek,1,42,0.0,0
+2-9047,Luar Jabodetabek,0,42,0.0,0
+2-9051,Luar Jabodetabek,0,42,0.0,0
+2-9051,Jabodetabek,1,42,0.0,0
+2-9060,Luar Jabodetabek,0,42,0.0,0
+2-9062,Luar Jabodetabek,0,42,0.0,0
+2-9080,Luar Jabodetabek,0,42,1.0,1
+2-9082,Luar Jabodetabek,0,42,1.0,1
+2-9086,Luar Jabodetabek,0,42,0.0,0
+2-9086,Jabodetabek,0,42,0.0,0
+2-9103,Luar Jabodetabek,1,42,1.0,1
+2-9132,Luar Jabodetabek,0,42,1.0,1
+2-9132,Jabodetabek,0,42,1.0,1
+2-9135,Luar Jabodetabek,0,42,0.0,0
+2-9144,Luar Jabodetabek,0,42,0.0,0
+2-9152,Luar Jabodetabek,0,42,0.0,0
+2-9153,Luar Jabodetabek,0,42,0.0,0
+2-9153,Jabodetabek,0,42,0.0,0
+2-9184,Luar Jabodetabek,0,42,1.0,1
+2-9184,Jabodetabek,1,42,1.0,1
+2-9222,Luar Jabodetabek,0,42,0.0,0
+2-9222,Jabodetabek,0,42,0.0,0
+2-9252,Jabodetabek,0,42,0.0,0
+2-926,Jabodetabek,1,42,0.0,0
+2-926,Luar Jabodetabek,1,42,0.0,0
+2-9293,Jabodetabek,0,42,1.0,1
+2-9294,Jabodetabek,0,42,0.0,0
+2-9317,Jabodetabek,0,42,0.0,0
+2-9347,Jabodetabek,0,42,1.0,1
+2-9353,Jabodetabek,0,42,1.0,1
+2-9375,Jabodetabek,0,42,0.0,0
+2-9377,Jabodetabek,0,42,0.0,0
+2-9379,Jabodetabek,0,42,1.0,1
+2-9387,Jabodetabek,1,42,1.0,1
+2-939,Jabodetabek,1,42,1.0,1
+2-939,Luar Jabodetabek,1,42,1.0,1
+2-9394,Jabodetabek,0,42,1.0,1
+2-9399,Jabodetabek,0,42,0.0,0
+2-9424,Jabodetabek,0,42,0.0,0
+2-9425,Jabodetabek,0,42,0.0,0
+2-9443,Jabodetabek,0,42,0.0,0
+2-945,Jabodetabek,1,42,0.0,0
+2-945,Luar Jabodetabek,1,42,0.0,0
+2-946,Jabodetabek,0,42,0.0,0
+2-9462,Jabodetabek,0,42,0.0,0
+2-9464,Jabodetabek,0,42,0.0,0
+2-9476,Jabodetabek,0,42,0.0,0
+2-9494,Jabodetabek,0,42,0.0,0
+2-9503,Jabodetabek,0,42,1.0,1
+2-9508,Jabodetabek,0,42,0.0,0
+2-9519,Jabodetabek,0,42,0.0,0
+2-9534,Jabodetabek,1,42,1.0,1
+2-9535,Jabodetabek,0,42,0.0,0
+2-9536,Jabodetabek,1,42,1.0,1
+2-9539,Jabodetabek,0,42,0.0,0
+2-9544,Jabodetabek,1,42,0.0,0
+2-9554,Jabodetabek,1,42,1.0,1
+2-9568,Jabodetabek,0,42,1.0,1
+2-9577,Jabodetabek,0,42,0.0,0
+2-9589,Jabodetabek,0,42,0.0,0
+2-9591,Jabodetabek,0,42,1.0,1
+2-9593,Jabodetabek,0,42,0.0,0
+2-9614,Jabodetabek,0,42,0.0,0
+2-9632,Jabodetabek,0,42,0.0,0
+2-9652,Jabodetabek,0,42,1.0,1
+2-9675,Jabodetabek,0,42,0.0,0
+2-9679,Jabodetabek,0,42,0.0,0
+2-9704,Jabodetabek,0,42,0.0,0
+2-9724,Jabodetabek,0,42,0.0,0
+2-973,Jabodetabek,1,42,0.0,0
+2-973,Luar Jabodetabek,1,42,0.0,0
+2-9730,Jabodetabek,0,42,0.0,0
+2-9732,Jabodetabek,0,42,0.0,0
+2-9755,Jabodetabek,0,42,1.0,1
+2-9761,Jabodetabek,0,42,1.0,1
+2-979,Jabodetabek,0,42,0.0,0
+2-9791,Jabodetabek,0,42,0.0,0
+2-981,Jabodetabek,1,42,1.0,1
+2-981,Luar Jabodetabek,0,42,1.0,1
+2-9811,Jabodetabek,0,42,0.0,0
+2-9815,Jabodetabek,0,42,0.0,0
+2-9829,Jabodetabek,0,42,0.0,0
+2-9863,Jabodetabek,0,42,0.0,0
+2-9864,Jabodetabek,1,42,1.0,1
+2-9892,Jabodetabek,0,42,0.0,0
+2-9908,Jabodetabek,1,42,0.0,0
+2-9924,Jabodetabek,0,42,0.0,0
+2-9957,Jabodetabek,0,42,0.0,0
+2-9967,Jabodetabek,1,42,1.0,1
+2-9973,Jabodetabek,0,42,0.0,0
+2-9974,Jabodetabek,0,42,1.0,1
+2-9979,Jabodetabek,0,42,0.0,0
+2-9985,Jabodetabek,1,42,1.0,1
+3-1004,Jabodetabek,1,42,1.0,1
+3-1009,Jabodetabek,1,42,1.0,1
+3-1032,Jabodetabek,1,42,1.0,1
+3-1049,Jabodetabek,1,42,0.0,0
+3-1056,Jabodetabek,1,42,0.0,0
+3-1060,Jabodetabek,0,42,0.0,0
+3-1065,Jabodetabek,0,42,0.0,0
+3-1072,Jabodetabek,1,42,1.0,1
+3-1077,Jabodetabek,1,42,1.0,1
+3-1077,Luar Jabodetabek,0,42,1.0,1
+3-1098,Jabodetabek,0,42,0.0,0
+3-1137,Jabodetabek,0,42,0.0,0
+3-1145,Jabodetabek,0,42,0.0,0
+3-1157,Jabodetabek,0,42,0.0,0
+3-1163,Jabodetabek,1,42,0.0,0
+3-1169,Jabodetabek,0,42,0.0,0
+3-1170,Jabodetabek,1,42,0.0,0
+3-1177,Jabodetabek,1,42,0.0,0
+3-1177,Luar Jabodetabek,0,42,0.0,0
+3-1189,Jabodetabek,1,42,0.0,0
+3-1189,Luar Jabodetabek,0,42,0.0,0
+3-1202,Jabodetabek,1,42,1.0,1
+3-1207,Jabodetabek,0,42,0.0,0
+3-1228,Jabodetabek,0,42,0.0,0
+3-1243,Jabodetabek,0,42,0.0,0
+3-1280,Jabodetabek,1,42,0.0,0
+3-1281,Jabodetabek,0,42,0.0,0
+3-1284,Jabodetabek,0,42,0.0,0
+3-1284,Luar Jabodetabek,0,42,0.0,0
+3-130,Jabodetabek,1,42,1.0,1
+3-1311,Jabodetabek,0,42,0.0,0
+3-1327,Jabodetabek,0,42,1.0,1
+3-1329,Jabodetabek,1,42,0.0,0
+3-1355,Jabodetabek,1,42,1.0,1
+3-1359,Jabodetabek,0,42,0.0,0
+3-1362,Jabodetabek,1,42,1.0,1
+3-1386,Jabodetabek,1,42,0.0,0
+3-1393,Jabodetabek,0,42,0.0,0
+3-1395,Jabodetabek,1,42,1.0,1
+3-1395,Luar Jabodetabek,0,42,1.0,1
+3-1415,Jabodetabek,1,42,1.0,1
+3-1415,Luar Jabodetabek,0,42,1.0,1
+3-1428,Jabodetabek,1,42,1.0,1
+3-1430,Jabodetabek,0,42,1.0,1
+3-1443,Jabodetabek,1,42,1.0,1
+3-1463,Jabodetabek,0,42,0.0,0
+3-1463,Luar Jabodetabek,0,42,0.0,0
+3-1485,Jabodetabek,0,42,1.0,1
+3-149,Jabodetabek,0,42,0.0,0
+3-1495,Jabodetabek,1,42,1.0,1
+3-15,Jabodetabek,0,42,0.0,0
+3-1500,Jabodetabek,0,42,0.0,0
+3-1500,Luar Jabodetabek,0,42,0.0,0
+3-1511,Jabodetabek,0,42,0.0,0
+3-1517,Jabodetabek,1,42,0.0,0
+3-1521,Jabodetabek,0,42,0.0,0
+3-1547,Jabodetabek,0,42,0.0,0
+3-1547,Luar Jabodetabek,0,42,0.0,0
+3-1551,Jabodetabek,0,42,1.0,1
+3-1570,Jabodetabek,1,42,0.0,0
+3-1570,Luar Jabodetabek,0,42,0.0,0
+3-1589,Jabodetabek,1,42,1.0,1
+3-1589,Luar Jabodetabek,1,42,1.0,1
+3-1598,Jabodetabek,0,42,1.0,1
+3-1612,Jabodetabek,0,42,0.0,0
+3-1635,Jabodetabek,1,42,0.0,0
+3-1637,Jabodetabek,1,42,1.0,1
+3-1644,Jabodetabek,0,42,0.0,0
+3-165,Jabodetabek,1,42,1.0,1
+3-1650,Jabodetabek,0,42,0.0,0
+3-1666,Jabodetabek,1,42,0.0,0
+3-1679,Jabodetabek,1,42,0.0,0
+3-1693,Jabodetabek,1,42,1.0,1
+3-1710,Jabodetabek,0,42,0.0,0
+3-1731,Jabodetabek,0,42,0.0,0
+3-1734,Jabodetabek,0,42,1.0,1
+3-1738,Jabodetabek,0,42,0.0,0
+3-1738,Luar Jabodetabek,0,42,0.0,0
+3-1747,Jabodetabek,0,42,0.0,0
+3-1747,Luar Jabodetabek,0,42,0.0,0
+3-1758,Jabodetabek,0,42,0.0,0
+3-1759,Jabodetabek,0,42,0.0,0
+3-1763,Jabodetabek,0,42,0.0,0
+3-1765,Jabodetabek,1,42,1.0,1
+3-1766,Jabodetabek,0,42,0.0,0
+3-1766,Luar Jabodetabek,0,42,0.0,0
+3-1778,Jabodetabek,0,42,0.0,0
+3-1785,Jabodetabek,0,42,0.0,0
+3-1786,Jabodetabek,0,42,0.0,0
+3-1791,Jabodetabek,0,42,0.0,0
+3-1798,Jabodetabek,1,42,1.0,1
+3-1798,Luar Jabodetabek,0,42,1.0,1
+3-18,Jabodetabek,0,42,1.0,1
+3-1801,Jabodetabek,1,42,0.0,0
+3-1805,Jabodetabek,1,42,1.0,1
+3-1815,Jabodetabek,0,42,0.0,0
+3-1815,Luar Jabodetabek,0,42,0.0,0
+3-1820,Jabodetabek,0,42,0.0,0
+3-1828,Jabodetabek,1,42,0.0,0
+3-1828,Luar Jabodetabek,0,42,0.0,0
+3-1859,Jabodetabek,0,42,0.0,0
+3-1895,Jabodetabek,0,42,0.0,0
+3-1896,Jabodetabek,1,42,1.0,1
+3-1905,Jabodetabek,0,42,1.0,1
+3-1926,Jabodetabek,1,42,1.0,1
+3-193,Jabodetabek,0,42,0.0,0
+3-1959,Jabodetabek,0,42,0.0,0
+3-1976,Jabodetabek,0,42,0.0,0
+3-1997,Jabodetabek,0,42,0.0,0
+3-1997,Luar Jabodetabek,0,42,0.0,0
+3-2,Jabodetabek,1,42,1.0,1
+3-2024,Jabodetabek,0,42,1.0,1
+3-2024,Luar Jabodetabek,1,42,1.0,1
+3-2025,Jabodetabek,0,42,0.0,0
+3-2037,Jabodetabek,0,42,0.0,0
+3-2037,Luar Jabodetabek,1,42,0.0,0
+3-2038,Jabodetabek,0,42,0.0,0
+3-2041,Jabodetabek,0,42,0.0,0
+3-2041,Luar Jabodetabek,0,42,0.0,0
+3-2046,Jabodetabek,0,42,0.0,0
+3-2094,Jabodetabek,0,42,0.0,0
+3-2134,Jabodetabek,1,42,1.0,1
+3-2134,Luar Jabodetabek,0,42,1.0,1
+3-2151,Jabodetabek,1,42,1.0,1
+3-2164,Jabodetabek,1,42,0.0,0
+3-2164,Luar Jabodetabek,1,42,0.0,0
+3-2169,Jabodetabek,1,42,0.0,0
+3-2169,Luar Jabodetabek,1,42,0.0,0
+3-2186,Jabodetabek,1,42,1.0,1
+3-2186,Luar Jabodetabek,0,42,1.0,1
+3-2199,Jabodetabek,1,42,1.0,1
+3-2199,Luar Jabodetabek,1,42,1.0,1
+3-2214,Jabodetabek,0,42,0.0,0
+3-2245,Jabodetabek,1,42,1.0,1
+3-2245,Luar Jabodetabek,0,42,1.0,1
+3-2278,Jabodetabek,1,42,1.0,1
+3-2284,Jabodetabek,0,42,0.0,0
+3-2284,Luar Jabodetabek,0,42,0.0,0
+3-2299,Jabodetabek,0,42,1.0,1
+3-2300,Jabodetabek,0,42,0.0,0
+3-2300,Luar Jabodetabek,0,42,0.0,0
+3-2324,Jabodetabek,1,42,1.0,1
+3-2324,Luar Jabodetabek,0,42,1.0,1
+3-234,Jabodetabek,0,42,0.0,0
+3-2357,Jabodetabek,0,42,0.0,0
+3-2374,Jabodetabek,0,42,0.0,0
+3-2379,Jabodetabek,1,42,1.0,1
+3-2384,Jabodetabek,0,42,0.0,0
+3-2399,Jabodetabek,1,42,1.0,1
+3-2399,Luar Jabodetabek,1,42,1.0,1
+3-2418,Jabodetabek,0,42,1.0,1
+3-2430,Jabodetabek,0,42,0.0,0
+3-2430,Luar Jabodetabek,1,42,0.0,0
+3-2437,Jabodetabek,0,42,0.0,0
+3-2437,Luar Jabodetabek,1,42,0.0,0
+3-2438,Jabodetabek,1,42,0.0,0
+3-2438,Luar Jabodetabek,0,42,0.0,0
+3-2445,Jabodetabek,0,42,0.0,0
+3-2449,Jabodetabek,0,42,0.0,0
+3-2450,Jabodetabek,0,42,1.0,1
+3-2450,Luar Jabodetabek,1,42,1.0,1
+3-2458,Jabodetabek,1,42,1.0,1
+3-2458,Luar Jabodetabek,1,42,1.0,1
+3-2471,Jabodetabek,0,42,0.0,0
+3-2471,Luar Jabodetabek,0,42,0.0,0
+3-2490,Jabodetabek,1,42,1.0,1
+3-2490,Luar Jabodetabek,1,42,1.0,1
+3-2517,Jabodetabek,1,42,0.0,0
+3-2517,Luar Jabodetabek,1,42,0.0,0
+3-2530,Jabodetabek,0,42,0.0,0
+3-255,Jabodetabek,0,42,0.0,0
+3-2560,Jabodetabek,0,42,1.0,1
+3-2560,Luar Jabodetabek,1,42,1.0,1
+3-2576,Jabodetabek,1,42,1.0,1
+3-2578,Jabodetabek,1,42,1.0,1
+3-2578,Luar Jabodetabek,1,42,1.0,1
+3-258,Jabodetabek,0,42,1.0,1
+3-2583,Jabodetabek,0,42,0.0,0
+3-2587,Jabodetabek,0,42,0.0,0
+3-2587,Luar Jabodetabek,1,42,0.0,0
+3-2616,Jabodetabek,0,42,0.0,0
+3-2617,Jabodetabek,0,42,0.0,0
+3-2617,Luar Jabodetabek,0,42,0.0,0
+3-2645,Jabodetabek,0,42,0.0,0
+3-2659,Jabodetabek,1,42,1.0,1
+3-2659,Luar Jabodetabek,1,42,1.0,1
+3-2671,Jabodetabek,0,42,0.0,0
+3-2677,Jabodetabek,0,42,0.0,0
+3-2685,Jabodetabek,0,42,0.0,0
+3-2695,Jabodetabek,0,42,0.0,0
+3-2695,Luar Jabodetabek,1,42,0.0,0
+3-2699,Jabodetabek,1,42,0.0,0
+3-2699,Luar Jabodetabek,0,42,1.0,1
+3-2712,Jabodetabek,1,42,1.0,1
+3-2712,Luar Jabodetabek,1,42,1.0,1
+3-2725,Jabodetabek,0,42,0.0,0
+3-2726,Jabodetabek,0,42,0.0,0
+3-2735,Jabodetabek,0,42,0.0,0
+3-2735,Luar Jabodetabek,0,42,0.0,0
+3-2737,Jabodetabek,0,42,0.0,0
+3-2737,Luar Jabodetabek,0,42,0.0,0
+3-2754,Jabodetabek,0,42,0.0,0
+3-2762,Jabodetabek,0,42,0.0,0
+3-2788,Jabodetabek,1,42,1.0,1
+3-2788,Luar Jabodetabek,1,42,1.0,1
+3-279,Jabodetabek,0,42,1.0,1
+3-2802,Jabodetabek,0,42,0.0,0
+3-2814,Jabodetabek,1,42,0.0,0
+3-2814,Luar Jabodetabek,1,42,0.0,0
+3-2820,Jabodetabek,1,42,0.0,0
+3-2820,Luar Jabodetabek,1,42,0.0,0
+3-2822,Jabodetabek,1,42,1.0,1
+3-2822,Luar Jabodetabek,1,42,1.0,1
+3-2829,Jabodetabek,0,42,1.0,1
+3-2829,Luar Jabodetabek,1,42,1.0,1
+3-2837,Jabodetabek,0,42,1.0,1
+3-2837,Luar Jabodetabek,1,42,1.0,1
+3-2844,Jabodetabek,0,42,1.0,1
+3-2851,Jabodetabek,0,42,0.0,0
+3-2861,Jabodetabek,0,42,0.0,0
+3-2861,Luar Jabodetabek,0,42,0.0,0
+3-2867,Jabodetabek,0,42,1.0,1
+3-2870,Jabodetabek,0,42,0.0,0
+3-2904,Jabodetabek,0,42,0.0,0
+3-2932,Jabodetabek,0,42,1.0,1
+3-2945,Jabodetabek,0,42,1.0,1
+3-2945,Luar Jabodetabek,1,42,1.0,1
+3-295,Jabodetabek,1,42,1.0,1
+3-2953,Jabodetabek,1,42,0.0,0
+3-2953,Luar Jabodetabek,0,42,0.0,0
+3-2958,Jabodetabek,1,42,1.0,1
+3-2958,Luar Jabodetabek,1,42,1.0,1
+3-2964,Jabodetabek,0,42,0.0,0
+3-2964,Luar Jabodetabek,0,42,1.0,1
+3-2967,Jabodetabek,1,42,1.0,1
+3-2967,Luar Jabodetabek,1,42,1.0,1
+3-2974,Jabodetabek,0,42,1.0,1
+3-2974,Luar Jabodetabek,1,42,1.0,1
+3-2979,Jabodetabek,1,42,0.0,0
+3-2989,Jabodetabek,0,42,0.0,0
+3-2990,Jabodetabek,0,42,1.0,1
+3-2994,Jabodetabek,1,42,0.0,0
+3-2994,Luar Jabodetabek,1,42,0.0,0
+3-2995,Jabodetabek,1,42,1.0,1
+3-2995,Luar Jabodetabek,1,42,1.0,1
+3-2996,Jabodetabek,1,42,0.0,0
+3-2996,Luar Jabodetabek,0,42,1.0,1
+3-318,Jabodetabek,0,42,0.0,0
+3-354,Jabodetabek,1,42,1.0,1
+3-367,Jabodetabek,1,42,1.0,1
+3-39,Jabodetabek,1,42,1.0,1
+3-421,Jabodetabek,1,42,1.0,1
+3-433,Jabodetabek,0,42,0.0,0
+3-459,Jabodetabek,0,42,0.0,0
+3-486,Jabodetabek,1,42,0.0,0
+3-513,Jabodetabek,0,42,0.0,0
+3-523,Jabodetabek,0,42,1.0,1
+3-525,Jabodetabek,0,42,0.0,0
+3-549,Jabodetabek,1,42,1.0,1
+3-569,Jabodetabek,1,42,1.0,1
+3-60,Jabodetabek,1,42,1.0,1
+3-606,Jabodetabek,0,42,0.0,0
+3-62,Jabodetabek,0,42,0.0,0
+3-652,Jabodetabek,0,42,0.0,0
+3-654,Jabodetabek,0,42,0.0,0
+3-658,Jabodetabek,0,42,0.0,0
+3-669,Jabodetabek,0,42,0.0,0
+3-673,Jabodetabek,0,42,0.0,0
+3-69,Jabodetabek,0,42,0.0,0
+3-691,Jabodetabek,0,42,0.0,0
+3-692,Jabodetabek,0,42,0.0,0
+3-703,Jabodetabek,1,42,0.0,0
+3-710,Jabodetabek,0,42,0.0,0
+3-712,Jabodetabek,0,42,0.0,0
+3-737,Jabodetabek,0,42,0.0,0
+3-761,Jabodetabek,0,42,1.0,1
+3-776,Jabodetabek,0,42,0.0,0
+3-778,Jabodetabek,0,42,0.0,0
+3-797,Jabodetabek,1,42,1.0,1
+3-806,Jabodetabek,0,42,0.0,0
+3-807,Jabodetabek,0,42,0.0,0
+3-810,Jabodetabek,0,42,1.0,1
+3-825,Jabodetabek,1,42,1.0,1
+3-828,Jabodetabek,0,42,0.0,0
+3-830,Jabodetabek,0,42,0.0,0
+3-842,Jabodetabek,0,42,0.0,0
+3-852,Jabodetabek,0,42,0.0,0
+3-869,Jabodetabek,1,42,1.0,1
+3-932,Jabodetabek,1,42,1.0,1
+3-938,Jabodetabek,0,42,0.0,0
+3-97,Jabodetabek,0,42,1.0,1
+3-990,Jabodetabek,0,42,0.0,0
+4-100,Jabodetabek,1,42,1.0,1
+4-1005,Jabodetabek,0,42,0.0,0
+4-1008,Jabodetabek,0,42,0.0,0
+4-1010,Jabodetabek,0,42,0.0,0
+4-1029,Jabodetabek,0,42,0.0,0
+4-1029,Luar Jabodetabek,1,42,0.0,0
+4-1043,Jabodetabek,0,42,0.0,0
+4-1062,Jabodetabek,0,42,1.0,1
+4-1062,Luar Jabodetabek,0,42,1.0,1
+4-1086,Jabodetabek,0,42,0.0,0
+4-109,Jabodetabek,0,42,0.0,0
+4-1108,Jabodetabek,0,42,0.0,0
+4-111,Jabodetabek,0,42,1.0,1
+4-1126,Jabodetabek,1,42,0.0,0
+4-1126,Luar Jabodetabek,1,42,0.0,0
+4-1139,Jabodetabek,0,42,1.0,1
+4-1139,Luar Jabodetabek,1,42,1.0,1
+4-1141,Jabodetabek,0,42,0.0,0
+4-1145,Jabodetabek,1,42,0.0,0
+4-1145,Luar Jabodetabek,1,42,0.0,0
+4-1168,Jabodetabek,0,42,1.0,1
+4-118,Jabodetabek,0,42,1.0,1
+4-1215,Jabodetabek,0,42,0.0,0
+4-1216,Jabodetabek,1,42,1.0,1
+4-1216,Luar Jabodetabek,1,42,1.0,1
+4-124,Jabodetabek,0,42,0.0,0
+4-1241,Jabodetabek,0,42,1.0,1
+4-1241,Luar Jabodetabek,0,42,1.0,1
+4-1253,Jabodetabek,0,42,0.0,0
+4-126,Jabodetabek,1,42,0.0,0
+4-1268,Jabodetabek,1,42,1.0,1
+4-1282,Jabodetabek,0,42,0.0,0
+4-1318,Jabodetabek,1,42,1.0,1
+4-1318,Luar Jabodetabek,0,42,0.0,0
+4-1332,Jabodetabek,1,42,0.0,0
+4-1343,Jabodetabek,0,42,0.0,0
+4-1346,Jabodetabek,1,42,1.0,1
+4-1346,Luar Jabodetabek,1,42,1.0,1
+4-1347,Jabodetabek,1,42,1.0,1
+4-1347,Luar Jabodetabek,1,42,1.0,1
+4-1356,Jabodetabek,0,42,1.0,1
+4-1356,Luar Jabodetabek,1,42,1.0,1
+4-1431,Jabodetabek,0,42,0.0,0
+4-1439,Jabodetabek,0,42,0.0,0
+4-1448,Jabodetabek,0,42,0.0,0
+4-1449,Jabodetabek,0,42,0.0,0
+4-1454,Jabodetabek,0,42,0.0,0
+4-1456,Jabodetabek,0,42,0.0,0
+4-1457,Jabodetabek,0,42,0.0,0
+4-1474,Jabodetabek,0,42,0.0,0
+4-1474,Luar Jabodetabek,0,42,0.0,0
+4-1482,Jabodetabek,0,42,0.0,0
+4-1483,Jabodetabek,0,42,0.0,0
+4-1483,Luar Jabodetabek,1,42,0.0,0
+4-1484,Jabodetabek,0,42,1.0,1
+4-1513,Jabodetabek,0,42,0.0,0
+4-1514,Jabodetabek,0,42,0.0,0
+4-1595,Jabodetabek,0,42,0.0,0
+4-1598,Jabodetabek,0,42,1.0,1
+4-162,Jabodetabek,0,42,0.0,0
+4-1621,Jabodetabek,0,42,1.0,1
+4-1621,Luar Jabodetabek,1,42,1.0,1
+4-1643,Jabodetabek,1,42,1.0,1
+4-1643,Luar Jabodetabek,0,42,0.0,0
+4-1644,Jabodetabek,1,42,1.0,1
+4-1644,Luar Jabodetabek,1,42,1.0,1
+4-1647,Jabodetabek,0,42,0.0,0
+4-1655,Jabodetabek,0,42,0.0,0
+4-1659,Jabodetabek,0,42,0.0,0
+4-1671,Jabodetabek,0,42,0.0,0
+4-1671,Luar Jabodetabek,0,42,0.0,0
+4-1672,Jabodetabek,0,42,0.0,0
+4-1672,Luar Jabodetabek,0,42,0.0,0
+4-1747,Jabodetabek,1,42,1.0,1
+4-1747,Luar Jabodetabek,1,42,1.0,1
+4-1800,Jabodetabek,0,42,0.0,0
+4-1800,Luar Jabodetabek,0,42,0.0,0
+4-1818,Jabodetabek,1,42,0.0,0
+4-1818,Luar Jabodetabek,1,42,0.0,0
+4-1822,Jabodetabek,0,42,0.0,0
+4-1852,Jabodetabek,0,42,0.0,0
+4-1862,Jabodetabek,1,42,0.0,0
+4-1862,Luar Jabodetabek,1,42,0.0,0
+4-1887,Jabodetabek,0,42,0.0,0
+4-189,Jabodetabek,0,42,0.0,0
+4-1892,Jabodetabek,0,42,0.0,0
+4-1895,Jabodetabek,0,42,0.0,0
+4-1895,Luar Jabodetabek,0,42,0.0,0
+4-1917,Jabodetabek,0,42,1.0,1
+4-1930,Jabodetabek,0,42,0.0,0
+4-1940,Jabodetabek,0,42,0.0,0
+4-1949,Jabodetabek,1,42,1.0,1
+4-1949,Luar Jabodetabek,1,42,1.0,1
+4-1951,Jabodetabek,0,42,0.0,0
+4-1951,Luar Jabodetabek,0,42,0.0,0
+4-1957,Jabodetabek,0,42,1.0,1
+4-1965,Jabodetabek,0,42,0.0,0
+4-1965,Luar Jabodetabek,0,42,0.0,0
+4-199,Jabodetabek,0,42,0.0,0
+4-1994,Jabodetabek,0,42,0.0,0
+4-1994,Luar Jabodetabek,1,42,0.0,0
+4-2004,Jabodetabek,0,42,0.0,0
+4-2004,Luar Jabodetabek,0,42,0.0,0
+4-2016,Jabodetabek,1,42,1.0,1
+4-2016,Luar Jabodetabek,0,42,1.0,1
+4-2033,Jabodetabek,0,42,0.0,0
+4-2036,Jabodetabek,0,42,0.0,0
+4-2036,Luar Jabodetabek,0,42,0.0,0
+4-2050,Jabodetabek,1,42,1.0,1
+4-2075,Jabodetabek,0,42,0.0,0
+4-2081,Jabodetabek,0,42,0.0,0
+4-2085,Jabodetabek,0,42,0.0,0
+4-2106,Jabodetabek,0,42,0.0,0
+4-2109,Jabodetabek,0,42,0.0,0
+4-211,Jabodetabek,0,42,0.0,0
+4-2127,Jabodetabek,1,42,0.0,0
+4-2127,Luar Jabodetabek,0,42,0.0,0
+4-2128,Jabodetabek,1,42,0.0,0
+4-2129,Jabodetabek,0,42,0.0,0
+4-2131,Jabodetabek,1,42,1.0,1
+4-2131,Luar Jabodetabek,0,42,1.0,1
+4-2191,Jabodetabek,0,42,0.0,0
+4-2194,Jabodetabek,0,42,0.0,0
+4-2205,Jabodetabek,0,42,0.0,0
+4-2227,Jabodetabek,0,42,0.0,0
+4-2231,Jabodetabek,1,42,1.0,1
+4-2242,Jabodetabek,1,42,0.0,0
+4-2242,Luar Jabodetabek,0,42,0.0,0
+4-226,Jabodetabek,0,42,1.0,1
+4-2263,Jabodetabek,0,42,0.0,0
+4-2276,Jabodetabek,0,42,0.0,0
+4-2292,Jabodetabek,0,42,0.0,0
+4-231,Jabodetabek,0,42,0.0,0
+4-2315,Jabodetabek,0,42,0.0,0
+4-2315,Luar Jabodetabek,0,42,0.0,0
+4-2340,Jabodetabek,1,42,1.0,1
+4-2353,Jabodetabek,0,42,0.0,0
+4-2377,Jabodetabek,0,42,0.0,0
+4-2377,Luar Jabodetabek,0,42,0.0,0
+4-238,Jabodetabek,0,42,0.0,0
+4-2382,Jabodetabek,1,42,0.0,0
+4-2383,Jabodetabek,1,42,0.0,0
+4-2383,Luar Jabodetabek,0,42,0.0,0
+4-2392,Jabodetabek,0,42,0.0,0
+4-2392,Luar Jabodetabek,0,42,0.0,0
+4-2417,Jabodetabek,0,42,0.0,0
+4-243,Jabodetabek,0,42,0.0,0
+4-2431,Jabodetabek,1,42,1.0,1
+4-244,Jabodetabek,0,42,0.0,0
+4-2453,Jabodetabek,0,42,0.0,0
+4-2453,Luar Jabodetabek,0,42,0.0,0
+4-2455,Jabodetabek,0,42,1.0,1
+4-247,Jabodetabek,0,42,0.0,0
+4-2489,Jabodetabek,1,42,1.0,1
+4-2511,Jabodetabek,0,42,0.0,0
+4-2543,Jabodetabek,0,42,0.0,0
+4-2558,Jabodetabek,0,42,0.0,0
+4-256,Jabodetabek,0,42,0.0,0
+4-26,Jabodetabek,0,42,0.0,0
+4-2608,Jabodetabek,0,42,0.0,0
+4-2611,Jabodetabek,0,42,0.0,0
+4-262,Jabodetabek,0,42,0.0,0
+4-2621,Jabodetabek,1,42,1.0,1
+4-2642,Jabodetabek,0,42,0.0,0
+4-2649,Jabodetabek,0,42,0.0,0
+4-2649,Luar Jabodetabek,0,42,0.0,0
+4-2655,Jabodetabek,1,42,1.0,1
+4-2661,Jabodetabek,1,42,1.0,1
+4-2674,Jabodetabek,1,42,1.0,1
+4-2682,Jabodetabek,0,42,0.0,0
+4-2682,Luar Jabodetabek,0,42,1.0,1
+4-2692,Jabodetabek,1,42,0.0,0
+4-2696,Jabodetabek,0,42,0.0,0
+4-2701,Jabodetabek,0,42,0.0,0
+4-2702,Jabodetabek,0,42,0.0,0
+4-2706,Jabodetabek,0,42,0.0,0
+4-2706,Luar Jabodetabek,0,42,0.0,0
+4-2718,Jabodetabek,0,42,0.0,0
+4-2718,Luar Jabodetabek,0,42,0.0,0
+4-2725,Jabodetabek,1,42,0.0,0
+4-2725,Luar Jabodetabek,0,42,1.0,1
+4-2735,Jabodetabek,0,42,0.0,0
+4-278,Jabodetabek,0,42,0.0,0
+4-2782,Jabodetabek,0,42,0.0,0
+4-2785,Jabodetabek,0,42,0.0,0
+4-2786,Jabodetabek,1,42,1.0,1
+4-2789,Jabodetabek,0,42,0.0,0
+4-2789,Luar Jabodetabek,0,42,0.0,0
+4-2799,Jabodetabek,0,42,0.0,0
+4-2799,Luar Jabodetabek,0,42,0.0,0
+4-2806,Jabodetabek,1,42,0.0,0
+4-2807,Jabodetabek,0,42,0.0,0
+4-2816,Jabodetabek,0,42,0.0,0
+4-2850,Jabodetabek,0,42,0.0,0
+4-2865,Jabodetabek,0,42,0.0,0
+4-2891,Jabodetabek,0,42,0.0,0
+4-2891,Luar Jabodetabek,0,42,0.0,0
+4-2901,Jabodetabek,0,42,0.0,0
+4-2912,Jabodetabek,0,42,0.0,0
+4-292,Jabodetabek,0,42,1.0,1
+4-2922,Jabodetabek,0,42,0.0,0
+4-2949,Jabodetabek,1,42,0.0,0
+4-295,Jabodetabek,1,42,1.0,1
+4-2952,Jabodetabek,0,42,0.0,0
+4-2960,Jabodetabek,0,42,0.0,0
+4-2977,Jabodetabek,0,42,0.0,0
+4-2986,Jabodetabek,0,42,0.0,0
+4-2991,Jabodetabek,0,42,1.0,1
+4-2997,Jabodetabek,1,42,1.0,1
+4-3023,Luar Jabodetabek,1,42,0.0,0
+4-3032,Luar Jabodetabek,1,42,1.0,1
+4-3044,Luar Jabodetabek,0,42,0.0,0
+4-305,Jabodetabek,0,42,0.0,0
+4-3085,Luar Jabodetabek,0,42,0.0,0
+4-3087,Luar Jabodetabek,1,42,1.0,1
+4-3093,Luar Jabodetabek,0,42,0.0,0
+4-3110,Luar Jabodetabek,0,42,0.0,0
+4-3113,Luar Jabodetabek,0,42,1.0,1
+4-3123,Luar Jabodetabek,0,42,0.0,0
+4-3132,Luar Jabodetabek,1,42,0.0,0
+4-3135,Luar Jabodetabek,0,42,0.0,0
+4-3142,Luar Jabodetabek,0,42,0.0,0
+4-3146,Luar Jabodetabek,0,42,1.0,1
+4-3153,Luar Jabodetabek,0,42,0.0,0
+4-3158,Luar Jabodetabek,0,42,0.0,0
+4-3207,Luar Jabodetabek,1,42,1.0,1
+4-3216,Luar Jabodetabek,1,42,1.0,1
+4-3225,Luar Jabodetabek,1,42,1.0,1
+4-3235,Luar Jabodetabek,1,42,1.0,1
+4-3244,Luar Jabodetabek,0,42,0.0,0
+4-3249,Luar Jabodetabek,0,42,0.0,0
+4-327,Jabodetabek,0,42,0.0,0
+4-330,Jabodetabek,0,42,0.0,0
+4-3300,Luar Jabodetabek,0,42,0.0,0
+4-3303,Luar Jabodetabek,0,42,0.0,0
+4-3310,Luar Jabodetabek,0,42,0.0,0
+4-3323,Luar Jabodetabek,1,42,1.0,1
+4-3329,Luar Jabodetabek,0,42,1.0,1
+4-3336,Luar Jabodetabek,1,42,1.0,1
+4-3337,Luar Jabodetabek,1,42,1.0,1
+4-3342,Luar Jabodetabek,0,42,0.0,0
+4-3354,Luar Jabodetabek,0,42,0.0,0
+4-3385,Luar Jabodetabek,0,42,0.0,0
+4-3393,Luar Jabodetabek,0,42,0.0,0
+4-3412,Luar Jabodetabek,0,42,0.0,0
+4-3414,Luar Jabodetabek,0,42,0.0,0
+4-3436,Luar Jabodetabek,1,42,1.0,1
+4-3439,Luar Jabodetabek,0,42,0.0,0
+4-3444,Luar Jabodetabek,0,42,0.0,0
+4-3451,Luar Jabodetabek,0,42,1.0,1
+4-3455,Luar Jabodetabek,0,42,0.0,0
+4-3458,Luar Jabodetabek,0,42,1.0,1
+4-3470,Luar Jabodetabek,0,42,1.0,1
+4-3491,Luar Jabodetabek,0,42,1.0,1
+4-3513,Luar Jabodetabek,1,42,1.0,1
+4-3514,Luar Jabodetabek,0,42,0.0,0
+4-3528,Luar Jabodetabek,1,42,1.0,1
+4-3528,Jabodetabek,1,42,1.0,1
+4-3534,Luar Jabodetabek,1,42,1.0,1
+4-3537,Luar Jabodetabek,0,42,0.0,0
+4-354,Jabodetabek,0,42,0.0,0
+4-3543,Luar Jabodetabek,1,42,0.0,0
+4-355,Jabodetabek,0,42,1.0,1
+4-3556,Luar Jabodetabek,0,42,0.0,0
+4-3567,Luar Jabodetabek,0,42,0.0,0
+4-3568,Luar Jabodetabek,1,42,1.0,1
+4-3572,Luar Jabodetabek,0,42,0.0,0
+4-3598,Luar Jabodetabek,0,42,0.0,0
+4-3619,Luar Jabodetabek,1,42,1.0,1
+4-3620,Luar Jabodetabek,0,42,0.0,0
+4-3628,Luar Jabodetabek,0,42,1.0,1
+4-3636,Luar Jabodetabek,1,42,1.0,1
+4-3643,Luar Jabodetabek,0,42,0.0,0
+4-3648,Luar Jabodetabek,1,42,1.0,1
+4-3657,Luar Jabodetabek,1,42,0.0,0
+4-3673,Luar Jabodetabek,0,42,0.0,0
+4-3673,Jabodetabek,0,42,0.0,0
+4-3686,Luar Jabodetabek,0,42,0.0,0
+4-3698,Luar Jabodetabek,0,42,0.0,0
+4-3717,Luar Jabodetabek,0,42,0.0,0
+4-3731,Luar Jabodetabek,0,42,0.0,0
+4-3762,Luar Jabodetabek,0,42,0.0,0
+4-3773,Luar Jabodetabek,1,42,1.0,1
+4-3777,Luar Jabodetabek,1,42,1.0,1
+4-3780,Luar Jabodetabek,0,42,0.0,0
+4-3790,Luar Jabodetabek,0,42,0.0,0
+4-3812,Luar Jabodetabek,0,42,0.0,0
+4-3838,Luar Jabodetabek,0,42,0.0,0
+4-3866,Luar Jabodetabek,0,42,0.0,0
+4-3869,Luar Jabodetabek,0,42,1.0,1
+4-3873,Luar Jabodetabek,0,42,0.0,0
+4-3877,Luar Jabodetabek,1,42,1.0,1
+4-3896,Luar Jabodetabek,1,42,1.0,1
+4-39,Jabodetabek,1,42,0.0,0
+4-3910,Luar Jabodetabek,1,42,1.0,1
+4-3924,Luar Jabodetabek,0,42,0.0,0
+4-3927,Luar Jabodetabek,0,42,0.0,0
+4-3947,Luar Jabodetabek,1,42,0.0,0
+4-3956,Luar Jabodetabek,0,42,0.0,0
+4-3961,Luar Jabodetabek,0,42,1.0,1
+4-3990,Luar Jabodetabek,0,42,0.0,0
+4-3991,Luar Jabodetabek,0,42,0.0,0
+4-3998,Luar Jabodetabek,0,42,1.0,1
+4-4018,Jabodetabek,1,42,0.0,0
+4-4019,Jabodetabek,0,42,1.0,1
+4-403,Jabodetabek,0,42,0.0,0
+4-4049,Jabodetabek,1,42,1.0,1
+4-4060,Jabodetabek,0,42,0.0,0
+4-4064,Jabodetabek,0,42,0.0,0
+4-4076,Jabodetabek,0,42,0.0,0
+4-4085,Jabodetabek,0,42,0.0,0
+4-4101,Jabodetabek,0,42,0.0,0
+4-4136,Jabodetabek,0,42,0.0,0
+4-4154,Jabodetabek,0,42,0.0,0
+4-4164,Jabodetabek,0,42,0.0,0
+4-4302,Jabodetabek,0,42,0.0,0
+4-4303,Jabodetabek,0,42,0.0,0
+4-4325,Jabodetabek,0,42,0.0,0
+4-4340,Jabodetabek,0,42,0.0,0
+4-4353,Jabodetabek,1,42,1.0,1
+4-4384,Jabodetabek,0,42,0.0,0
+4-4426,Jabodetabek,0,42,0.0,0
+4-4479,Jabodetabek,1,42,1.0,1
+4-4505,Jabodetabek,0,42,0.0,0
+4-4506,Jabodetabek,0,42,0.0,0
+4-4536,Jabodetabek,0,42,0.0,0
+4-4542,Jabodetabek,0,42,1.0,1
+4-4570,Jabodetabek,0,42,0.0,0
+4-4577,Jabodetabek,0,42,0.0,0
+4-4588,Jabodetabek,0,42,1.0,1
+4-4593,Jabodetabek,0,42,0.0,0
+4-4608,Jabodetabek,0,42,0.0,0
+4-4611,Jabodetabek,0,42,0.0,0
+4-4617,Jabodetabek,0,42,0.0,0
+4-4641,Jabodetabek,0,42,0.0,0
+4-4648,Jabodetabek,0,42,0.0,0
+4-4649,Jabodetabek,0,42,1.0,1
+4-4663,Jabodetabek,0,42,0.0,0
+4-469,Jabodetabek,1,42,1.0,1
+4-4727,Jabodetabek,0,42,0.0,0
+4-4731,Jabodetabek,0,42,0.0,0
+4-4738,Jabodetabek,0,42,0.0,0
+4-4747,Jabodetabek,0,42,0.0,0
+4-476,Jabodetabek,0,42,0.0,0
+4-4771,Jabodetabek,0,42,0.0,0
+4-4794,Jabodetabek,0,42,0.0,0
+4-4802,Jabodetabek,0,42,1.0,1
+4-4826,Jabodetabek,0,42,0.0,0
+4-4835,Jabodetabek,0,42,0.0,0
+4-4843,Jabodetabek,0,42,1.0,1
+4-4855,Jabodetabek,0,42,0.0,0
+4-486,Jabodetabek,0,42,0.0,0
+4-4870,Jabodetabek,0,42,0.0,0
+4-4900,Jabodetabek,0,42,0.0,0
+4-4901,Jabodetabek,0,42,0.0,0
+4-4923,Jabodetabek,0,42,0.0,0
+4-4944,Jabodetabek,0,42,0.0,0
+4-4952,Jabodetabek,0,42,0.0,0
+4-4957,Jabodetabek,0,42,0.0,0
+4-4987,Jabodetabek,0,42,0.0,0
+4-5000,Jabodetabek,0,42,0.0,0
+4-540,Jabodetabek,0,42,0.0,0
+4-557,Jabodetabek,0,42,0.0,0
+4-571,Jabodetabek,0,42,0.0,0
+4-59,Jabodetabek,0,42,0.0,0
+4-595,Jabodetabek,1,42,1.0,1
+4-608,Jabodetabek,0,42,0.0,0
+4-611,Jabodetabek,0,42,1.0,1
+4-628,Jabodetabek,0,42,1.0,1
+4-642,Jabodetabek,0,42,1.0,1
+4-658,Jabodetabek,1,42,0.0,0
+4-669,Jabodetabek,0,42,0.0,0
+4-670,Jabodetabek,0,42,0.0,0
+4-675,Jabodetabek,1,42,1.0,1
+4-682,Jabodetabek,0,42,0.0,0
+4-7,Jabodetabek,1,42,1.0,1
+4-722,Jabodetabek,0,42,0.0,0
+4-735,Jabodetabek,0,42,0.0,0
+4-738,Jabodetabek,1,42,1.0,1
+4-770,Jabodetabek,1,42,0.0,0
+4-78,Jabodetabek,0,42,0.0,0
+4-780,Jabodetabek,0,42,0.0,0
+4-790,Jabodetabek,0,42,0.0,0
+4-795,Jabodetabek,0,42,0.0,0
+4-796,Jabodetabek,0,42,0.0,0
+4-798,Jabodetabek,0,42,0.0,0
+4-8,Jabodetabek,0,42,0.0,0
+4-807,Jabodetabek,0,42,0.0,0
+4-815,Jabodetabek,0,42,0.0,0
+4-825,Jabodetabek,0,42,1.0,1
+4-83,Jabodetabek,0,42,1.0,1
+4-84,Jabodetabek,0,42,0.0,0
+4-871,Jabodetabek,0,42,0.0,0
+4-884,Jabodetabek,0,42,0.0,0
+4-905,Jabodetabek,0,42,0.0,0
+4-916,Jabodetabek,1,42,1.0,1
+4-919,Jabodetabek,1,42,1.0,1
+4-93,Jabodetabek,0,42,0.0,0
+4-936,Jabodetabek,0,42,0.0,0
+4-947,Jabodetabek,1,42,1.0,1
+4-948,Jabodetabek,0,42,0.0,0
+4-984,Jabodetabek,0,42,0.0,0

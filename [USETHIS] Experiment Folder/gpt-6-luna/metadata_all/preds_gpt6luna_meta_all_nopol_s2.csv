@@ -1,0 +1,1134 @@
+text_id,annotator_id,ethnicity,religion,disability,lgbt,gender,age,domisili,pendidikan terakhir,status pekerjaan,president vote leaning,domisili_seg,true_insults,true_identity_attack,true_threat_incitement_to_violence,true_profanity_obscenity,true_sexually_explicit,seed,pred_insults,prob_insults,pred_identity_attack,prob_identity_attack,pred_threat_incitement_to_violence,prob_threat_incitement_to_violence,pred_profanity_obscenity,prob_profanity_obscenity,pred_sexually_explicit,prob_sexually_explicit
+1-1051,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1051,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1076,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1076,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1101,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1101,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1101,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1128,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1128,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1476,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1476,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1514,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1514,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1676,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1676,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1676,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1736,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1736,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1747,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+1-1747,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+1-1747,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+1-1899,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1899,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1929,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1929,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-1944,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-1944,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-2021,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-2021,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-2047,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-2047,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-2055,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-2055,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-2069,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-2069,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-2069,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-2318,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-2318,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-2723,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-2723,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-28,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-28,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-3504,2,Madura,Islam,no,no,F,22,Madura,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-3504,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-3652,2,Madura,Islam,no,no,F,22,Madura,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-3652,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-3652,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-40,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-40,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-4197,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4197,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4224,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-4224,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-4224,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-4398,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4398,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4641,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4641,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4641,32,Tionghoa,Kristen,no,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4733,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-4733,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-4733,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-4737,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-4737,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-4982,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-4982,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5003,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5003,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5015,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5015,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5015,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5015,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5062,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5062,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5062,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5063,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,1,1,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5063,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5063,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,1,1,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5063,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5063,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5063,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5071,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5071,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5071,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5071,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,1,0,1,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5071,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5075,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,1,1,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5075,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5075,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5075,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5088,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,1,1.0,1,1.0,0,0.0,0,0.0,1,1.0
+1-5088,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+1-5088,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,0,1,42,1,1.0,1,1.0,0,0.0,0,0.0,1,1.0
+1-5093,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5093,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5093,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5099,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5099,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5099,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5099,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5099,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5159,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5159,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5159,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5159,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5177,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5177,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5177,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5177,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5198,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,1,1.0
+1-5198,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,1,1.0
+1-5198,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,1,1.0
+1-5206,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+1-5206,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+1-5206,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+1-5209,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5209,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5209,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5215,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5215,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,1,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5215,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5241,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5241,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5241,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5255,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5255,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5258,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5258,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5258,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5258,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5258,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5271,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5271,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5271,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5271,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5299,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+1-5299,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5299,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5341,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5341,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5341,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5341,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5341,27,Aceh,Islam,no,no,M,59,Banda Aceh,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5341,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5380,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5380,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5380,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5380,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5386,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5386,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5386,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5389,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5389,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5389,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5389,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5389,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-5402,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,1,1.0,0,0.0,1,1.0,1,1.0
+1-5402,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,0,1,42,1,1.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5402,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5402,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,1,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5402,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,1,1.0
+1-5410,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5410,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5410,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5410,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5413,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5413,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5413,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5413,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5413,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5590,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5590,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5590,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5590,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5650,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5650,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5650,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5650,27,Aceh,Islam,no,no,M,59,Banda Aceh,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5666,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5666,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5666,27,Aceh,Islam,no,no,M,59,Banda Aceh,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5688,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5688,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5688,27,Aceh,Islam,no,no,M,59,Banda Aceh,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5703,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5703,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-5703,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5703,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5729,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5729,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5729,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5729,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5729,27,Aceh,Islam,no,no,M,59,Banda Aceh,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5729,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5747,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5747,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5747,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5747,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5747,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-5910,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5910,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5910,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-5910,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+1-6027,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6027,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6027,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6050,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6050,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6052,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-6052,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-6052,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-6066,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6066,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6066,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6076,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+1-6076,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+1-6076,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+1-6076,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+1-6087,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6087,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6087,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6089,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6089,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6089,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6109,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,1,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6109,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6124,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6124,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6124,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6125,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6125,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6125,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6139,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6139,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6167,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6167,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6167,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6178,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6178,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6178,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6188,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6188,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6188,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6194,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6194,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6194,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6200,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6200,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6200,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6257,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6257,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6257,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-626,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-626,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+1-6267,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6267,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6267,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6273,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6273,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6291,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6291,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6291,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6326,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6326,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6340,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6340,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6340,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6579,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6579,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6579,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-658,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-658,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6604,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6604,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6611,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6611,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6693,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6693,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6694,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6694,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6694,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6900,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6900,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-6900,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+1-6941,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+1-6941,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+1-6941,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+1-8,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+1-8,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+101-15,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,4,Bali,Hindu,no,no,M,23,Bandung,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,0,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,1,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,16,Bugis,Islam,no,no,F,19,Makassar,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,1,1,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-15,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,4,Bali,Hindu,no,no,M,23,Bandung,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,1,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,1,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,16,Bugis,Islam,no,no,F,19,Makassar,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,0,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,30,Minang,Islam,no,no,F,31,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-16,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,4,Bali,Hindu,no,no,M,23,Bandung,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,16,Bugis,Islam,no,no,F,19,Makassar,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-31,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,1,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,4,Bali,Hindu,no,no,M,23,Bandung,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,16,Bugis,Islam,no,no,F,19,Makassar,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-41,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,1,1,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,1,0,0,1,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,1,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,4,Bali,Hindu,no,no,M,23,Bandung,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,16,Bugis,Islam,no,no,F,19,Makassar,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+101-70,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+102-50,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,2,Madura,Islam,no,no,F,22,Madura,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+102-50,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-112,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-112,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-3,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,2,Madura,Islam,no,no,F,22,Madura,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-3,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+103-58,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,2,Madura,Islam,no,no,F,22,Madura,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Luar Jabodetabek,1,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-58,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,8,Arab,Islam,no,no,M,23,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,6,Minang,Ahmadiyah,no,no,F,22,Jakarta,Sarjana (S1),Bekerja,3,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,9,Jawa,Islam,no,no,F,21,Magelang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+103-77,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-10088,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-10088,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-10088,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,1,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-1014,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1014,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10151,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-10158,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-10158,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-10158,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10179,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-10179,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-10179,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-10234,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10234,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10314,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10381,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10505,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1061,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1061,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1061,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1061,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-10618,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-10628,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10703,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10703,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10783,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-10855,13,Dayak,Katolik,no,no,M,20,Pontianak,Sarjana (S1),Pelajar/Mahasiswa,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1094,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1106,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1114,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1114,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11144,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11144,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11144,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11150,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11150,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11150,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11292,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11292,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11292,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1130,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1130,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1130,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1140,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1140,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1140,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1140,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1140,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11402,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11402,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11402,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11430,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-11580,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11580,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11580,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-11811,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-11811,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-11886,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+2-11886,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+2-11920,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+2-11920,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+2-11920,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,1,1.0,1,1.0
+2-12059,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12059,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12244,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-12363,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12363,33,Tionghoa,Kristen,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12476,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12476,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12492,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12775,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-12778,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-12778,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12778,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-12787,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1289,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1289,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1289,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1292,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1292,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1339,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-1339,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-1339,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-1366,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-1366,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-1370,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1370,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1412,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1412,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1437,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1437,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1437,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1450,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1450,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1469,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1480,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1480,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1480,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-151,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-151,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-152,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-152,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-1523,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1523,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1523,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1556,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1556,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1558,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1558,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1558,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1558,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1599,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-1669,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1669,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1669,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1759,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-1759,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-2177,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-2177,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-224,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-231,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-2354,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-2354,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-2354,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,0,1,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-2496,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-2496,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-255,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-255,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-255,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-256,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-2602,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-2602,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-2747,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-2747,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-2766,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-2766,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-2768,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-2768,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-2768,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-2905,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-2905,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,1,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-2905,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-294,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-294,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-2954,10,Tionghoa,Buddha,no,no,F,20,Tangerang,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-2954,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-2954,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-3069,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-3069,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-31,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3120,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-3120,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-323,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3380,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3380,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3392,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3392,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3399,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3406,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3406,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3425,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3425,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-3438,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3438,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3442,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3442,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3444,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3470,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3470,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3470,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3486,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,1,1.0
+2-3486,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+2-3486,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+2-3512,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-3512,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-3567,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3567,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3567,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3613,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3613,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3645,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3645,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3645,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3645,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3645,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3661,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3661,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-3757,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-3819,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3819,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3824,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3824,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3831,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-3831,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-3831,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-388,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-388,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-389,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3929,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3929,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3969,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,1,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-3969,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-398,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4007,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4077,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4077,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4077,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-408,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-408,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-408,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4092,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4092,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4092,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4092,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4180,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4180,29,Sasak,Islam,no,no,M,36,Mataram,Sarjana (S1),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4180,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4200,3,Batak,Kepercayaan Lokal,no,no,F,29,Medan,Sarjana (S1),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4200,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4200,25,Aceh,Islam,no,no,F,39,Banda Aceh,Doktor (S3),Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4235,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-4235,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-4235,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-4252,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4252,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-4254,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,0,0.0,1,1.0
+2-4254,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,0,1,42,1,1.0,0,0.0,0,0.0,0,0.0,1,1.0
+2-4254,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,0,0.0,1,1.0
+2-429,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-43,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,1,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-43,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-4301,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4301,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4301,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4392,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-4392,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4392,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4426,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+2-4426,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-4426,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-4480,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4481,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4481,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4567,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-4567,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-460,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-460,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4719,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4719,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-474,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4757,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4757,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4757,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-4765,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-4765,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-4765,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4766,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-4879,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,1,1,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-4879,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4879,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-4909,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-4909,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-495,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-495,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-495,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-503,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-506,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-512,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-514,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-515,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-515,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5160,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-5160,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-5160,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-5160,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-5231,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5231,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5235,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-5235,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,1,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-526,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-53,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-53,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-53,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5309,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-5309,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5309,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5474,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-5474,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-5845,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5845,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5952,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-5952,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-5972,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5972,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-5989,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-5989,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-5989,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-6227,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-6227,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-6227,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-6261,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+2-6261,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,0,1,42,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0
+2-6280,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-6280,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-6395,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6395,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6395,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6449,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6449,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-650,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-650,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-6502,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6502,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6528,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-6528,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-653,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6534,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6534,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6556,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6556,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6605,7,Minang,Islam,yes,no,F,27,Padang,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6605,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-6605,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-680,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-680,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-680,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-682,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-682,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7009,15,Tionghoa,Katolik,yes,no,F,21,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,3,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-7009,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-7172,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7172,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-72,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7451,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7451,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7605,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-7605,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-7627,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7627,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,1,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7646,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7646,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7646,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7653,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7653,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7688,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7717,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7717,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7720,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7720,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-7767,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7767,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7767,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-794,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7996,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-7996,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-7996,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-8035,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-8117,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-8119,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-8119,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-8129,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8241,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-8241,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-8241,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,1,1.0,0,0.0,1,1.0,0,0.0
+2-8241,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-828,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8305,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-8305,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8305,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8308,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8308,28,Bali,Hindu,no,no,M,40,Mataram,Sekolah Menengah Atas (SMA),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8323,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8337,11,Bugis,Islam,no,yes,M,25,Jakarta,Sarjana (S1),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-837,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-847,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-847,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-847,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8540,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8540,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8540,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8642,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8642,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8642,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8705,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-8705,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9018,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-9018,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-9018,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-9018,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+2-9116,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,0,0,1,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9116,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9116,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9184,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9184,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9186,12,Melayu,Islam,no,no,F,34,Riau,Sarjana (S1),Ibu Rumah Tangga,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-9186,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-9186,24,Bugis,Islam,no,no,F,32,Padang,Magister (S2),Bekerja,1,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-9186,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-935,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-935,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-935,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-937,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-937,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-937,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9387,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-941,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-941,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-941,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-941,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9432,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9463,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9536,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-9562,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+2-9734,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+2-9764,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-9771,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-9936,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+2-9949,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-1001,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1005,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1009,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,1,1.0,1,1.0,0,0.0
+3-1009,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-1020,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+3-1026,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1032,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1067,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1067,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1067,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1072,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1089,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1089,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1089,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,1,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1108,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1115,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1115,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1128,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1128,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1139,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-1163,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1165,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1165,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1165,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1209,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1289,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-13,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-13,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1312,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1312,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1362,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1371,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1377,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-1377,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-1386,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1395,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+3-1395,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+3-1411,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1418,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-1418,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-1418,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-1429,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1429,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1429,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1434,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1465,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1471,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1478,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1478,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1495,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1495,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1495,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1517,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1523,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1557,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,1,1.0,1,1.0,0,0.0
+3-1557,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,1,0,0,42,1,1.0,1,1.0,1,1.0,1,1.0,0,0.0
+3-1588,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1624,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-1625,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1627,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-170,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-170,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1720,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1730,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1730,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1764,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1764,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1803,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1828,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1828,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1966,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-1966,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-1966,31,Tobelo,Islam,no,no,M,36,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2031,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2031,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2031,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2031,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2085,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2085,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2085,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2105,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2105,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2105,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2115,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2115,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2147,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2147,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2147,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2150,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2150,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2169,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2169,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2169,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2186,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-2186,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-2209,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2209,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2209,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2209,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2247,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0
+3-2278,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-2278,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-235,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-235,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-235,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2391,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2391,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2391,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2398,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2398,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2398,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2430,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2430,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2446,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2446,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2494,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-2517,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2517,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2517,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2517,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2629,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2629,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2629,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2652,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2652,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2652,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2652,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2682,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2682,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2682,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2713,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2713,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2713,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2744,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2813,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+3-2813,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,0,0,1,1,42,1,1.0,0,0.0,0,0.0,1,1.0,1,1.0
+3-2829,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2829,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-2829,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-2854,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2854,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2995,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2995,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2995,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-2996,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-2996,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-405,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-405,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-405,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-480,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-480,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-56,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-589,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-604,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-604,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-621,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-628,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-628,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-628,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,1,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-7,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-7,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-7,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+3-70,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+3-719,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-719,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-72,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,1,0,42,1,1.0,1,1.0,1,1.0,1,1.0,0,0.0
+3-72,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,1,1,0,42,1,1.0,0,0.0,1,1.0,1,1.0,0,0.0
+3-825,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-932,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-935,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-935,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+3-976,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+3-976,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-1040,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1040,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1040,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1040,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1040,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1171,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1171,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1171,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1182,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1182,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1189,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1189,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1222,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,1,1.0
+4-1222,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,0,0,0,1,42,0,0.0,1,1.0,0,0.0,0,0.0,1,1.0
+4-1324,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1324,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1374,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1374,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1389,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-1389,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-1389,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1542,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1554,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1554,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,1,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1554,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1554,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1561,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1561,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1561,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1561,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1567,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1567,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1568,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1568,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1618,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1618,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1618,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1644,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1644,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1644,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1644,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1657,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1657,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1731,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1731,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-1885,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1885,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-1949,21,Sunda,Islam,no,no,F,39,Bogor,Sarjana (S1),Bekerja,1,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+4-1949,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+4-1949,26,Sunda,Islam,no,no,M,27,Bandung,Magister (S2),Bekerja,2,Luar Jabodetabek,0,1,0,0,1,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-1949,22,Sunda,Islam,no,no,F,41,Sumedang,Sarjana (S1),Tidak Bekerja,3,Luar Jabodetabek,0,1,0,0,1,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-2006,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2016,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+4-2016,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,1,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+4-2016,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+4-2032,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2050,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-2117,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2122,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2122,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2122,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2131,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-2131,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-2203,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2229,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2229,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+4-2229,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,0,1,0,0,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+4-2229,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,1,42,1,1.0,1,1.0,1,1.0,0,0.0,0,0.0
+4-2281,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2281,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2284,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2284,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,1,1,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2304,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2304,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2327,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2334,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2354,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2354,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2494,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2494,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,0,1,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2508,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2564,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2570,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2619,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+4-2619,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,1,1.0
+4-2619,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+4-2657,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-2724,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2733,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-2733,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-2733,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-2795,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2795,23,Ternate,Islam,no,no,M,35,Ternate,Sarjana (S1),Bekerja,1,Luar Jabodetabek,0,1,1,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2835,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2852,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-2949,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-295,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-2997,20,Sunda,Islam,no,no,M,43,Jakarta,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3013,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3023,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3032,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-3084,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-3088,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3094,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-3152,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3198,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,1,1.0
+4-3212,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+4-3216,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3220,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3245,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3272,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3276,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3509,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3528,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3528,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3528,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3543,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3550,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3568,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-357,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-357,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,0,0,0,1,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-357,34,Bali,Hindu,no,no,F,20,Jakarta,Sekolah Menengah Atas (SMA),Pelajar/Mahasiswa,-,Jabodetabek,0,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-3669,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3719,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3823,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3910,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-3913,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,0,0,1,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+4-3916,5,Jawa,Syiah,no,no,M,46,Bandung,Diploma,Bekerja,Golput,Luar Jabodetabek,1,0,0,0,0,42,0,0.0,1,1.0,1,1.0,0,0.0,0,0.0
+4-4070,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-4096,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,0,0,1,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-429,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-4298,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-4371,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,1,0,42,1,1.0,0,0.0,0,0.0,1,1.0,0,0.0
+4-4414,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-4440,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,1,1,0,1,0,42,1,1.0,1,1.0,0,0.0,1,1.0,0,0.0
+4-468,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0
+4-4782,1,Tionghoa,Kristen,no,no,F,50,Jakarta,Diploma,Bekerja,2,Jabodetabek,0,1,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-595,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,0,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-595,18,Bali,Hindu,yes,no,M,34,Jakarta,Magister (S2),Tidak Bekerja,2,Jabodetabek,1,1,0,0,0,42,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+4-941,19,Batak,Kristen,no,no,F,39,Depok,Magister (S2),Bekerja,2,Jabodetabek,1,0,0,0,0,42,1,1.0,1,1.0,0,0.0,0,0.0,0,0.0
